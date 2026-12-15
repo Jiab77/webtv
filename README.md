@@ -20,7 +20,7 @@ It does not broadcast any channels of its own: it reads public playlist links. C
 
 ## ▶️ Use it
 
-<p>The easiest way is to open the <a href="https://jiab77.github.io/webtv/" target="_blank" rel="noreferrer">live app</a> — nothing to install, nothing to set up. It works right away in the browser on desktop, tablet and phone.
+<p>The easiest way is to open the <a href="https://jiab77.github.io/webtv/" target="_blank" rel="noreferrer">live app</a> — nothing to install, nothing to set up. It works right away in the browser on desktop, tablet and phone.</p>
 
 You can also **install it as an app** and launch it from your desktop or home screen:
 
