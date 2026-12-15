@@ -18,9 +18,20 @@ It does not broadcast any channels of its own: it reads public playlist links. C
 - Channels marked `[Geo-blocked]` or `[Not 24/7]` are greyed out with a warning.
 - The layout adapts to large screens and to mobile (filters turn into a row of chips).
 
-## 🚀 How to test it locally
+## ▶️ Use it
 
-Just serve the folder with a local web server. For example, from this folder:
+<p>The easiest way is to open the <a href="https://jiab77.github.io/webtv/" target="_blank" rel="noreferrer">live app</a> — nothing to install, nothing to set up. It works right away in the browser on desktop, tablet and phone.
+
+You can also **install it as an app** and launch it from your desktop or home screen:
+
+- **On a computer (Chrome / Edge):** look for the **install icon** at the right end of the address bar and click it (or use the browser menu → **Install WebTV…**). The app then opens in its own window, without the browser bar, and its icon lands in your dock / taskbar / applications menu — exactly like a native app.
+- **On mobile:** use your browser's **Add to Home screen** / **Install app** action (Android: usually in the ⋮ menu — iPhone / iPad: **Share** → **Add to Home Screen**).
+
+Installation needs a secure origin (HTTPS), which is the case for the live app above — and for `localhost` if you run it locally.
+
+## 🚀 Test / develop locally
+
+If you want to work on the code or run it from a local copy, serve the folder with a local web server. For example, from this folder:
 
 ```sh
 php -S 127.0.0.1:8000
@@ -29,10 +40,10 @@ php -S 127.0.0.1:8000
 Then open <http://127.0.0.1:8000> in your browser.
 
 > [!TIP]
-> You can also use any other local web server instead of PHP if you prefer.
+> Any local web server works instead of PHP if you prefer (for example `npx serve`, `python3 -m http.server`, etc.).
 
 > [!NOTE]
-> No install is needed: no dependencies to download, no build step. The video playback library is loaded from the internet when a channel starts. To install it on the home screen, the page must be opened over HTTPS or from `localhost` (a browser rule).
+> No dependencies to download, no build step. The video playback library is loaded from the internet when a channel starts. `localhost` counts as a secure origin, so you can also test the install flow locally from there.
 
 ## 🗂️ Files
 
