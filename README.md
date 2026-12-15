@@ -1,8 +1,6 @@
 <div align="center">
   <h1> 📺 WebTV</h1>
-
   <p>A lightweight IPTV player that needs no installation. It runs in the browser on desktop, tablet and phone, and can be added to the home screen like an app (it is a "<a href="https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps" target="_blank" rel="noreferrer">PWA</a>").</p>
-
 </div>
 
 It does not broadcast any channels of its own: it reads public playlist links. Channels and logos come from [iptv-org/iptv](https://github.com/iptv-org/iptv).
@@ -28,7 +26,8 @@ You can also **install it like a native app** (no signature, no store review):
 **Install WebTV…**. It opens in its own window and its icon lands in your dock / taskbar.
 - **On mobile:** **Add to Home screen** / **Install app** (Android: ⋮ menu — iPhone / iPad: **Share** → **Add to Home Screen**).
 
-Installation needs HTTPS — true for the live app, and for `localhost` if you test locally.
+> [!NOTE]
+> Installation only works on secure pages. The live app is served over HTTPS; when testing locally, `http://localhost` or `http://127.0.0.1` counts as secure too — no HTTPS setup needed.
 
 ## 🚀 Test / develop locally
 
