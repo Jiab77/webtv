@@ -49,16 +49,15 @@ Then open <http://127.0.0.1:8000> in your browser.
 
 | File | Role |
 |---|---|
-| `index.html` | The page and the layout of the interface. |
-| `styles.css` | Appearance (dark theme, screen adaptation). |
-| `app.js` | Logic: filters, search, channel list, keyboard navigation. |
-| `m3u.js` | Reading channel playlists (M3U format). |
-| `player.js` | Video and audio player, based on [mediabunny](https://mediabunny.dev/). |
-| `data/manifest.json` | The list of categories, languages and areas, with links to the playlists. |
-| `sw.js` | Service worker: caches the interface only, never the streams or playlists. |
-| `manifest.webmanifest` + `icons/` | Icons and settings for installation as an app. |
-| `scripts/build-manifest.php` | Small script to regenerate `data/manifest.json` from `PLAYLISTS.md`. |
-| `data/backup/` | Dated backups of files before changes (do not publish). |
+| [`index.html`](index.html) | The page and the layout of the interface. |
+| [`styles.css`](styles.css) | Appearance (dark theme, screen adaptation). |
+| [`app.js`](app.js) | Logic: filters, search, channel list, keyboard navigation. |
+| [`m3u.js`](m3u.js) | Reading channel playlists (M3U format). |
+| [`player.js`](player.js) | Video and audio player, based on [mediabunny](https://mediabunny.dev/). |
+| [`data/manifest.json`](data/manifest.json) | The list of categories, languages and areas, with links to the playlists. |
+| [`sw.js`](sw.js) | Service worker: caches the interface only, never the streams or playlists. |
+| [`manifest.webmanifest`](manifest.webmanifest) + [`icons/`](icons/) | Icons and settings for installation as an app. |
+| [`scripts/build-manifest.php`](scripts/build-manifest.php) | Small script to regenerate [`data/manifest.json`](data/manifest.json) from [`PLAYLISTS.md`](https://github.com/iptv-org/iptv/blob/master/PLAYLISTS.md). |
 
 ## 🔄 Updating the channel list
 
