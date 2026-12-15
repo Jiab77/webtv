@@ -1,0 +1,79 @@
+<div align="center">
+  <h1> 📺 WebTV</h1>
+
+  <p>A lightweight IPTV player that needs no installation. It runs in the browser on desktop, tablet and phone, and can be added to the home screen like an app (it is a "<a href="https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps" target="_blank" rel="noreferrer">PWA</a>").</p>
+
+</div>
+
+It does not broadcast any channels of its own: it reads public playlist links. Channels and logos come from [iptv-org/iptv](https://github.com/iptv-org/iptv).
+
+![WebTV Desktop View](images/webtv-desktop-view.png)
+
+## ✨ Features
+
+- Three ways to find a channel: by **category** (News, Sports, Kids...), by **language**, or by **area** (countries and regions).
+- A **search box** to filter the channels on screen.
+- A **player** with play/pause, volume, fullscreen, and a **"next stream"** button when a link does not work.
+- A **TV mode** (TV button, top right) for navigating with the arrow keys of a keyboard or remote.
+- Channels marked `[Geo-blocked]` or `[Not 24/7]` are greyed out with a warning.
+- The layout adapts to large screens and to mobile (filters turn into a row of chips).
+
+## 🚀 How to test it locally
+
+Just serve the folder with a local web server. For example, from this folder:
+
+```sh
+php -S 127.0.0.1:8000
+```
+
+Then open <http://127.0.0.1:8000> in your browser.
+
+> [!TIP]
+> You can also use any other local web server instead of PHP if you prefer.
+
+> [!NOTE]
+> No install is needed: no dependencies to download, no build step. The video playback library is loaded from the internet when a channel starts. To install it on the home screen, the page must be opened over HTTPS or from `localhost` (a browser rule).
+
+## 🗂️ Files
+
+| File | Role |
+|---|---|
+| `index.html` | The page and the layout of the interface. |
+| `styles.css` | Appearance (dark theme, screen adaptation). |
+| `app.js` | Logic: filters, search, channel list, keyboard navigation. |
+| `m3u.js` | Reading channel playlists (M3U format). |
+| `player.js` | Video and audio player, based on [mediabunny](https://mediabunny.dev/). |
+| `data/manifest.json` | The list of categories, languages and areas, with links to the playlists. |
+| `sw.js` | Service worker: caches the interface only, never the streams or playlists. |
+| `manifest.webmanifest` + `icons/` | Icons and settings for installation as an app. |
+| `scripts/build-manifest.php` | Small script to regenerate `data/manifest.json` from `PLAYLISTS.md`. |
+| `data/backup/` | Dated backups of files before changes (do not publish). |
+
+## 🔄 Updating the channel list
+
+The channel list does not change when you click a category: the app fetches the matching list from the iptv-org site. `data/manifest.json` only holds the links to those lists.
+
+To regenerate it from a local copy of `PLAYLISTS.md`:
+
+```sh
+php scripts/build-manifest.php /path/to/PLAYLISTS.md data/manifest.json
+```
+
+## ⚠️ Known limits
+
+- Some channels cannot be played because of browser restrictions (links without cross-origin permission): the "next stream" button lets you try another link.
+- One channel, **Gulli**, loads but does not show the picture in some players: its video stream is interlaced and the playback engine cannot decode it. Audio works, picture does not. One idea is to fall back to the browser's native video player for this case, but it is not done yet.
+
+## 🌐 Sources
+
+- Channel lists: [iptv-org/iptv](https://github.com/iptv-org/iptv) (CC0).
+- Video playback: [mediabunny](https://mediabunny.dev/), loaded from jsDelivr.
+
+## 👥 Credits
+
+- **Lead Developer / Architect**: **Jiab77**
+- **AI Sorcerer & Co-Creator**: **[Jarvis](https://github.com/jiab77/ai-pipeline)**
+
+## ⚖️ License
+
+MIT License.

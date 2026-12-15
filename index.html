@@ -1,0 +1,108 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08080d">
+  <meta name="description" content="WebTV - Lightweight IPTV player as a PWA">
+  <title>WebTV</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="mask-icon" href="./icons/icon.svg" color="#7c5cff">
+  <meta name="msapplication-TileColor" content="#08080d">
+  <meta name="msapplication-TileImage" content="./icons/icon-192.png">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="webtv home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-name">Web<span>TV</span></span>
+      <span class="brand-tag">PWA</span>
+    </a>
+
+    <nav class="tabs" role="tablist" aria-label="Browse mode">
+      <button class="tab is-active" role="tab" aria-selected="true" data-axis="category" type="button">Categories</button>
+      <button class="tab" role="tab" aria-selected="false" data-axis="language" type="button">Languages</button>
+      <button class="tab" role="tab" aria-selected="false" data-axis="area" type="button">Areas</button>
+    </nav>
+
+    <div class="top-actions">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input id="search" type="search" placeholder="Search channels..." autocomplete="off" spellcheck="false" aria-label="Search channels">
+        <kbd>/</kbd>
+      </label>
+      <button class="icon-btn" id="tvToggle" type="button" aria-pressed="false" title="TV mode (arrow keys)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="13" rx="2.5"/><path d="M8 21h8M12 17.5V21"/></svg>
+        <span class="icon-btn-label">TV</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="rail" id="rail" aria-label="Filters">
+      <div class="rail-head">
+        <h2 id="railTitle">Categories</h2>
+        <span class="rail-count" id="railCount"></span>
+      </div>
+      <div class="rail-list" id="railList"></div>
+    </aside>
+
+    <section class="stage">
+      <div class="player" id="player">
+        <div class="player-art" aria-hidden="true"></div>
+        <canvas class="player-screen" id="screen" aria-label="Video output"></canvas>
+
+        <div class="player-top">
+          <span class="chip chip-live is-dormant"><span class="live-dot"></span> LIVE</span>
+          <span class="chip chip-ghost is-dormant" id="playerQuality">1080p</span>
+          <span class="player-title" id="playerTitle">Select a channel</span>
+        </div>
+        <div class="player-status" id="playerStatus" role="status" aria-live="polite"></div>
+
+        <button class="big-play" id="bigPlay" type="button" aria-label="Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+        </button>
+
+        <div class="player-controls">
+          <button class="ctrl" id="playBtn" type="button" aria-label="Play">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h3v14H8zM13 5h3v14h-3z" fill="currentColor"/></svg>
+          </button>
+          <span class="ctrl-time" id="ctrlTime">--:--</span>
+          <div class="progress is-dormant" id="progress" role="slider" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="progress-fill" id="progressFill"></div></div>
+          <button class="ctrl" id="volumeBtn" type="button" aria-label="Mute">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 9a4 4 0 0 1 0 6"/></svg>
+          </button>
+          <button class="ctrl" id="nextStream" type="button" aria-label="Next stream" title="Next stream">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5v13l9-6.5z"/><path d="M15 5v14M19 5v14"/></svg>
+          </button>
+          <button class="ctrl" id="fullscreenBtn" type="button" aria-label="Fullscreen">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-filters" id="mobileFilters" aria-label="Filters"></div>
+
+      <div class="results-head">
+        <div>
+          <h2 id="resultsTitle">All channels</h2>
+          <p class="results-meta" id="resultsMeta">Preview</p>
+        </div>
+        <span class="hint" id="navHint">Select a channel to load it into the player</span>
+      </div>
+
+      <div class="channels" id="channels" role="list"></div>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

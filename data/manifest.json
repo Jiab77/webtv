@@ -1,0 +1,2629 @@
+{
+    "source": "https://github.com/iptv-org/iptv/blob/master/PLAYLISTS.md",
+    "axes": {
+        "category": {
+            "title": "Categories",
+            "items": [
+                {
+                    "name": "Animation",
+                    "count": 179,
+                    "url": "https://iptv-org.github.io/iptv/categories/animation.m3u",
+                    "emoji": "🎬"
+                },
+                {
+                    "name": "Auto",
+                    "count": 33,
+                    "url": "https://iptv-org.github.io/iptv/categories/auto.m3u",
+                    "emoji": "🚗"
+                },
+                {
+                    "name": "Business",
+                    "count": 80,
+                    "url": "https://iptv-org.github.io/iptv/categories/business.m3u",
+                    "emoji": "💼"
+                },
+                {
+                    "name": "Classic",
+                    "count": 88,
+                    "url": "https://iptv-org.github.io/iptv/categories/classic.m3u",
+                    "emoji": "📻"
+                },
+                {
+                    "name": "Comedy",
+                    "count": 186,
+                    "url": "https://iptv-org.github.io/iptv/categories/comedy.m3u",
+                    "emoji": "😂"
+                },
+                {
+                    "name": "Cooking",
+                    "count": 62,
+                    "url": "https://iptv-org.github.io/iptv/categories/cooking.m3u",
+                    "emoji": "🍳"
+                },
+                {
+                    "name": "Culture",
+                    "count": 199,
+                    "url": "https://iptv-org.github.io/iptv/categories/culture.m3u",
+                    "emoji": "🎭"
+                },
+                {
+                    "name": "Documentary",
+                    "count": 234,
+                    "url": "https://iptv-org.github.io/iptv/categories/documentary.m3u",
+                    "emoji": "🎥"
+                },
+                {
+                    "name": "Education",
+                    "count": 211,
+                    "url": "https://iptv-org.github.io/iptv/categories/education.m3u",
+                    "emoji": "🎓"
+                },
+                {
+                    "name": "Entertainment",
+                    "count": 898,
+                    "url": "https://iptv-org.github.io/iptv/categories/entertainment.m3u",
+                    "emoji": "✨"
+                },
+                {
+                    "name": "Family",
+                    "count": 62,
+                    "url": "https://iptv-org.github.io/iptv/categories/family.m3u",
+                    "emoji": "👨‍👩‍👧"
+                },
+                {
+                    "name": "General",
+                    "count": 2889,
+                    "url": "https://iptv-org.github.io/iptv/categories/general.m3u",
+                    "emoji": "📺"
+                },
+                {
+                    "name": "Interactive",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/categories/interactive.m3u",
+                    "emoji": "🎮"
+                },
+                {
+                    "name": "Kids",
+                    "count": 453,
+                    "url": "https://iptv-org.github.io/iptv/categories/kids.m3u",
+                    "emoji": "🧸"
+                },
+                {
+                    "name": "Legislative",
+                    "count": 177,
+                    "url": "https://iptv-org.github.io/iptv/categories/legislative.m3u",
+                    "emoji": "🏛️"
+                },
+                {
+                    "name": "Lifestyle",
+                    "count": 155,
+                    "url": "https://iptv-org.github.io/iptv/categories/lifestyle.m3u",
+                    "emoji": "🌿"
+                },
+                {
+                    "name": "Movies",
+                    "count": 743,
+                    "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+                    "emoji": "🎞️"
+                },
+                {
+                    "name": "Music",
+                    "count": 782,
+                    "url": "https://iptv-org.github.io/iptv/categories/music.m3u",
+                    "emoji": "🎵"
+                },
+                {
+                    "name": "News",
+                    "count": 1078,
+                    "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
+                    "emoji": "📰"
+                },
+                {
+                    "name": "Outdoor",
+                    "count": 79,
+                    "url": "https://iptv-org.github.io/iptv/categories/outdoor.m3u",
+                    "emoji": "🏕️"
+                },
+                {
+                    "name": "Public",
+                    "count": 47,
+                    "url": "https://iptv-org.github.io/iptv/categories/public.m3u",
+                    "emoji": "🏤"
+                },
+                {
+                    "name": "Relax",
+                    "count": 14,
+                    "url": "https://iptv-org.github.io/iptv/categories/relax.m3u",
+                    "emoji": "☯️"
+                },
+                {
+                    "name": "Religious",
+                    "count": 839,
+                    "url": "https://iptv-org.github.io/iptv/categories/religious.m3u",
+                    "emoji": "🕊️"
+                },
+                {
+                    "name": "Science",
+                    "count": 21,
+                    "url": "https://iptv-org.github.io/iptv/categories/science.m3u",
+                    "emoji": "🔬"
+                },
+                {
+                    "name": "Series",
+                    "count": 466,
+                    "url": "https://iptv-org.github.io/iptv/categories/series.m3u",
+                    "emoji": "📽️"
+                },
+                {
+                    "name": "Shop",
+                    "count": 80,
+                    "url": "https://iptv-org.github.io/iptv/categories/shop.m3u",
+                    "emoji": "🛍️"
+                },
+                {
+                    "name": "Sports",
+                    "count": 513,
+                    "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+                    "emoji": "🏆"
+                },
+                {
+                    "name": "Travel",
+                    "count": 65,
+                    "url": "https://iptv-org.github.io/iptv/categories/travel.m3u",
+                    "emoji": "✈️"
+                },
+                {
+                    "name": "Weather",
+                    "count": 21,
+                    "url": "https://iptv-org.github.io/iptv/categories/weather.m3u",
+                    "emoji": "🌦️"
+                },
+                {
+                    "name": "Undefined",
+                    "count": 1474,
+                    "url": "https://iptv-org.github.io/iptv/categories/undefined.m3u",
+                    "emoji": "❓"
+                }
+            ]
+        },
+        "language": {
+            "title": "Languages",
+            "items": [
+                {
+                    "name": "English",
+                    "count": 2936,
+                    "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
+                    "emoji": "🇬🇧"
+                },
+                {
+                    "name": "Spanish",
+                    "count": 2483,
+                    "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
+                    "emoji": "🇪🇸"
+                },
+                {
+                    "name": "Russian",
+                    "count": 591,
+                    "url": "https://iptv-org.github.io/iptv/languages/rus.m3u",
+                    "emoji": "🇷🇺"
+                },
+                {
+                    "name": "French",
+                    "count": 498,
+                    "url": "https://iptv-org.github.io/iptv/languages/fra.m3u",
+                    "emoji": "🇫🇷"
+                },
+                {
+                    "name": "Portuguese",
+                    "count": 468,
+                    "url": "https://iptv-org.github.io/iptv/languages/por.m3u",
+                    "emoji": "🇵🇹"
+                },
+                {
+                    "name": "Arabic",
+                    "count": 396,
+                    "url": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+                    "emoji": "🇸🇦"
+                },
+                {
+                    "name": "Italian",
+                    "count": 353,
+                    "url": "https://iptv-org.github.io/iptv/languages/ita.m3u",
+                    "emoji": "🇮🇹"
+                },
+                {
+                    "name": "Hindi",
+                    "count": 336,
+                    "url": "https://iptv-org.github.io/iptv/languages/hin.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "German",
+                    "count": 326,
+                    "url": "https://iptv-org.github.io/iptv/languages/deu.m3u",
+                    "emoji": "🇩🇪"
+                },
+                {
+                    "name": "Romanian",
+                    "count": 250,
+                    "url": "https://iptv-org.github.io/iptv/languages/ron.m3u",
+                    "emoji": "🇷🇴"
+                },
+                {
+                    "name": "Chinese",
+                    "count": 238,
+                    "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+                    "emoji": "🇨🇳"
+                },
+                {
+                    "name": "Persian",
+                    "count": 201,
+                    "url": "https://iptv-org.github.io/iptv/languages/fas.m3u",
+                    "emoji": "🇮🇷"
+                },
+                {
+                    "name": "Turkish",
+                    "count": 192,
+                    "url": "https://iptv-org.github.io/iptv/languages/tur.m3u",
+                    "emoji": "🇹🇷"
+                },
+                {
+                    "name": "Dutch",
+                    "count": 183,
+                    "url": "https://iptv-org.github.io/iptv/languages/nld.m3u",
+                    "emoji": "🇳🇱"
+                },
+                {
+                    "name": "Indonesian",
+                    "count": 174,
+                    "url": "https://iptv-org.github.io/iptv/languages/ind.m3u",
+                    "emoji": "🇮🇩"
+                },
+                {
+                    "name": "Hungarian",
+                    "count": 166,
+                    "url": "https://iptv-org.github.io/iptv/languages/hun.m3u",
+                    "emoji": "🇭🇺"
+                },
+                {
+                    "name": "Polish",
+                    "count": 161,
+                    "url": "https://iptv-org.github.io/iptv/languages/pol.m3u",
+                    "emoji": "🇵🇱"
+                },
+                {
+                    "name": "Ukrainian",
+                    "count": 139,
+                    "url": "https://iptv-org.github.io/iptv/languages/ukr.m3u",
+                    "emoji": "🇺🇦"
+                },
+                {
+                    "name": "Danish",
+                    "count": 121,
+                    "url": "https://iptv-org.github.io/iptv/languages/dan.m3u",
+                    "emoji": "🇩🇰"
+                },
+                {
+                    "name": "Vietnamese",
+                    "count": 120,
+                    "url": "https://iptv-org.github.io/iptv/languages/vie.m3u",
+                    "emoji": "🇻🇳"
+                },
+                {
+                    "name": "Tamil",
+                    "count": 107,
+                    "url": "https://iptv-org.github.io/iptv/languages/tam.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Swedish",
+                    "count": 98,
+                    "url": "https://iptv-org.github.io/iptv/languages/swe.m3u",
+                    "emoji": "🇸🇪"
+                },
+                {
+                    "name": "Bulgarian",
+                    "count": 95,
+                    "url": "https://iptv-org.github.io/iptv/languages/bul.m3u",
+                    "emoji": "🇧🇬"
+                },
+                {
+                    "name": "Czech",
+                    "count": 95,
+                    "url": "https://iptv-org.github.io/iptv/languages/ces.m3u",
+                    "emoji": "🇨🇿"
+                },
+                {
+                    "name": "Bengali",
+                    "count": 93,
+                    "url": "https://iptv-org.github.io/iptv/languages/ben.m3u",
+                    "emoji": "🇧🇩"
+                },
+                {
+                    "name": "Greek",
+                    "count": 90,
+                    "url": "https://iptv-org.github.io/iptv/languages/ell.m3u",
+                    "emoji": "🇬🇷"
+                },
+                {
+                    "name": "Urdu",
+                    "count": 87,
+                    "url": "https://iptv-org.github.io/iptv/languages/urd.m3u",
+                    "emoji": "🇵🇰"
+                },
+                {
+                    "name": "Malayalam",
+                    "count": 84,
+                    "url": "https://iptv-org.github.io/iptv/languages/mal.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Korean",
+                    "count": 82,
+                    "url": "https://iptv-org.github.io/iptv/languages/kor.m3u",
+                    "emoji": "🇰🇷"
+                },
+                {
+                    "name": "Norwegian",
+                    "count": 81,
+                    "url": "https://iptv-org.github.io/iptv/languages/nor.m3u",
+                    "emoji": "🇳🇴"
+                },
+                {
+                    "name": "Panjabi",
+                    "count": 75,
+                    "url": "https://iptv-org.github.io/iptv/languages/pan.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Thai",
+                    "count": 74,
+                    "url": "https://iptv-org.github.io/iptv/languages/tha.m3u",
+                    "emoji": "🇹🇭"
+                },
+                {
+                    "name": "Slovak",
+                    "count": 72,
+                    "url": "https://iptv-org.github.io/iptv/languages/slk.m3u",
+                    "emoji": "🇸🇰"
+                },
+                {
+                    "name": "Telugu",
+                    "count": 67,
+                    "url": "https://iptv-org.github.io/iptv/languages/tel.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Hebrew",
+                    "count": 51,
+                    "url": "https://iptv-org.github.io/iptv/languages/heb.m3u",
+                    "emoji": "🇮🇱"
+                },
+                {
+                    "name": "Catalan",
+                    "count": 50,
+                    "url": "https://iptv-org.github.io/iptv/languages/cat.m3u",
+                    "emoji": "🇪🇸"
+                },
+                {
+                    "name": "Kazakh",
+                    "count": 48,
+                    "url": "https://iptv-org.github.io/iptv/languages/kaz.m3u",
+                    "emoji": "🇰🇿"
+                },
+                {
+                    "name": "Albanian",
+                    "count": 45,
+                    "url": "https://iptv-org.github.io/iptv/languages/sqi.m3u",
+                    "emoji": "🇦🇱"
+                },
+                {
+                    "name": "Mongolian",
+                    "count": 39,
+                    "url": "https://iptv-org.github.io/iptv/languages/mon.m3u",
+                    "emoji": "🇲🇳"
+                },
+                {
+                    "name": "Serbian",
+                    "count": 39,
+                    "url": "https://iptv-org.github.io/iptv/languages/srp.m3u",
+                    "emoji": "🇷🇸"
+                },
+                {
+                    "name": "Kurdish",
+                    "count": 35,
+                    "url": "https://iptv-org.github.io/iptv/languages/kur.m3u",
+                    "emoji": "🇮🇶"
+                },
+                {
+                    "name": "Croatian",
+                    "count": 31,
+                    "url": "https://iptv-org.github.io/iptv/languages/hrv.m3u",
+                    "emoji": "🇭🇷"
+                },
+                {
+                    "name": "Kannada",
+                    "count": 29,
+                    "url": "https://iptv-org.github.io/iptv/languages/kan.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Macedonian",
+                    "count": 26,
+                    "url": "https://iptv-org.github.io/iptv/languages/mkd.m3u",
+                    "emoji": "🇲🇰"
+                },
+                {
+                    "name": "Khmer",
+                    "count": 24,
+                    "url": "https://iptv-org.github.io/iptv/languages/khm.m3u",
+                    "emoji": "🇰🇭"
+                },
+                {
+                    "name": "Swahili",
+                    "count": 24,
+                    "url": "https://iptv-org.github.io/iptv/languages/swa.m3u",
+                    "emoji": "🇰🇪"
+                },
+                {
+                    "name": "Gujarati",
+                    "count": 23,
+                    "url": "https://iptv-org.github.io/iptv/languages/guj.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Pashto",
+                    "count": 23,
+                    "url": "https://iptv-org.github.io/iptv/languages/pus.m3u",
+                    "emoji": "🇦🇫"
+                },
+                {
+                    "name": "Japanese",
+                    "count": 22,
+                    "url": "https://iptv-org.github.io/iptv/languages/jpn.m3u",
+                    "emoji": "🇯🇵"
+                },
+                {
+                    "name": "Marathi",
+                    "count": 22,
+                    "url": "https://iptv-org.github.io/iptv/languages/mar.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Undefined",
+                    "count": 22,
+                    "url": "https://iptv-org.github.io/iptv/languages/undefined.m3u",
+                    "emoji": "🏳️"
+                },
+                {
+                    "name": "Papiamento",
+                    "count": 20,
+                    "url": "https://iptv-org.github.io/iptv/languages/pap.m3u",
+                    "emoji": "🇨🇼"
+                },
+                {
+                    "name": "Burmese",
+                    "count": 18,
+                    "url": "https://iptv-org.github.io/iptv/languages/mya.m3u",
+                    "emoji": "🇲🇲"
+                },
+                {
+                    "name": "Finnish",
+                    "count": 18,
+                    "url": "https://iptv-org.github.io/iptv/languages/fin.m3u",
+                    "emoji": "🇫🇮"
+                },
+                {
+                    "name": "Assamese",
+                    "count": 16,
+                    "url": "https://iptv-org.github.io/iptv/languages/asm.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Nepali",
+                    "count": 16,
+                    "url": "https://iptv-org.github.io/iptv/languages/nep.m3u",
+                    "emoji": "🇳🇵"
+                },
+                {
+                    "name": "Belarusian",
+                    "count": 15,
+                    "url": "https://iptv-org.github.io/iptv/languages/bel.m3u",
+                    "emoji": "🇧🇾"
+                },
+                {
+                    "name": "Lithuanian",
+                    "count": 15,
+                    "url": "https://iptv-org.github.io/iptv/languages/lit.m3u",
+                    "emoji": "🇱🇹"
+                },
+                {
+                    "name": "Slovenian",
+                    "count": 15,
+                    "url": "https://iptv-org.github.io/iptv/languages/slv.m3u",
+                    "emoji": "🇸🇮"
+                },
+                {
+                    "name": "Tajik",
+                    "count": 15,
+                    "url": "https://iptv-org.github.io/iptv/languages/tgk.m3u",
+                    "emoji": "🇹🇯"
+                },
+                {
+                    "name": "Georgian",
+                    "count": 14,
+                    "url": "https://iptv-org.github.io/iptv/languages/kat.m3u",
+                    "emoji": "🇬🇪"
+                },
+                {
+                    "name": "Haitian",
+                    "count": 14,
+                    "url": "https://iptv-org.github.io/iptv/languages/hat.m3u",
+                    "emoji": "🇭🇹"
+                },
+                {
+                    "name": "Sinhala",
+                    "count": 14,
+                    "url": "https://iptv-org.github.io/iptv/languages/sin.m3u",
+                    "emoji": "🇱🇰"
+                },
+                {
+                    "name": "Bhojpuri",
+                    "count": 13,
+                    "url": "https://iptv-org.github.io/iptv/languages/bho.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Bosnian",
+                    "count": 13,
+                    "url": "https://iptv-org.github.io/iptv/languages/bos.m3u",
+                    "emoji": "🇧🇦"
+                },
+                {
+                    "name": "Dari (Parsi)",
+                    "count": 13,
+                    "url": "https://iptv-org.github.io/iptv/languages/prd.m3u",
+                    "emoji": "🇦🇫"
+                },
+                {
+                    "name": "Ganda",
+                    "count": 13,
+                    "url": "https://iptv-org.github.io/iptv/languages/lug.m3u",
+                    "emoji": "🇺🇬"
+                },
+                {
+                    "name": "Latvian",
+                    "count": 13,
+                    "url": "https://iptv-org.github.io/iptv/languages/lav.m3u",
+                    "emoji": "🇱🇻"
+                },
+                {
+                    "name": "Oriya (macrolanguage)",
+                    "count": 12,
+                    "url": "https://iptv-org.github.io/iptv/languages/ori.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Kirghiz",
+                    "count": 11,
+                    "url": "https://iptv-org.github.io/iptv/languages/kir.m3u",
+                    "emoji": "🇰🇬"
+                },
+                {
+                    "name": "Somali",
+                    "count": 11,
+                    "url": "https://iptv-org.github.io/iptv/languages/som.m3u",
+                    "emoji": "🇸🇴"
+                },
+                {
+                    "name": "Azerbaijani",
+                    "count": 10,
+                    "url": "https://iptv-org.github.io/iptv/languages/aze.m3u",
+                    "emoji": "🇦🇿"
+                },
+                {
+                    "name": "Galician",
+                    "count": 10,
+                    "url": "https://iptv-org.github.io/iptv/languages/glg.m3u",
+                    "emoji": "🇪🇸"
+                },
+                {
+                    "name": "Tagalog",
+                    "count": 10,
+                    "url": "https://iptv-org.github.io/iptv/languages/tgl.m3u",
+                    "emoji": "🇵🇭"
+                },
+                {
+                    "name": "Yue Chinese",
+                    "count": 10,
+                    "url": "https://iptv-org.github.io/iptv/languages/yue.m3u",
+                    "emoji": "🇭🇰"
+                },
+                {
+                    "name": "Armenian",
+                    "count": 9,
+                    "url": "https://iptv-org.github.io/iptv/languages/hye.m3u",
+                    "emoji": "🇦🇲"
+                },
+                {
+                    "name": "Basque",
+                    "count": 9,
+                    "url": "https://iptv-org.github.io/iptv/languages/eus.m3u",
+                    "emoji": "🇪🇸"
+                },
+                {
+                    "name": "Dhivehi",
+                    "count": 9,
+                    "url": "https://iptv-org.github.io/iptv/languages/div.m3u",
+                    "emoji": "🇲🇻"
+                },
+                {
+                    "name": "Estonian",
+                    "count": 9,
+                    "url": "https://iptv-org.github.io/iptv/languages/est.m3u",
+                    "emoji": "🇪🇪"
+                },
+                {
+                    "name": "Malay",
+                    "count": 9,
+                    "url": "https://iptv-org.github.io/iptv/languages/msa.m3u",
+                    "emoji": "🇲🇾"
+                },
+                {
+                    "name": "Turkmen",
+                    "count": 9,
+                    "url": "https://iptv-org.github.io/iptv/languages/tuk.m3u",
+                    "emoji": "🇹🇲"
+                },
+                {
+                    "name": "Letzeburgesch",
+                    "count": 8,
+                    "url": "https://iptv-org.github.io/iptv/languages/ltz.m3u",
+                    "emoji": "🇱🇺"
+                },
+                {
+                    "name": "Maithili",
+                    "count": 8,
+                    "url": "https://iptv-org.github.io/iptv/languages/mai.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Maltese",
+                    "count": 8,
+                    "url": "https://iptv-org.github.io/iptv/languages/mlt.m3u",
+                    "emoji": "🇲🇹"
+                },
+                {
+                    "name": "Undetermined",
+                    "count": 8,
+                    "url": "https://iptv-org.github.io/iptv/languages/und.m3u",
+                    "emoji": "🏳️"
+                },
+                {
+                    "name": "Uzbek",
+                    "count": 8,
+                    "url": "https://iptv-org.github.io/iptv/languages/uzb.m3u",
+                    "emoji": "🇺🇿"
+                },
+                {
+                    "name": "Amharic",
+                    "count": 7,
+                    "url": "https://iptv-org.github.io/iptv/languages/amh.m3u",
+                    "emoji": "🇪🇹"
+                },
+                {
+                    "name": "Kinyarwanda",
+                    "count": 7,
+                    "url": "https://iptv-org.github.io/iptv/languages/kin.m3u",
+                    "emoji": "🇷🇼"
+                },
+                {
+                    "name": "Javanese",
+                    "count": 6,
+                    "url": "https://iptv-org.github.io/iptv/languages/jav.m3u",
+                    "emoji": "🇮🇩"
+                },
+                {
+                    "name": "Mandarin Chinese",
+                    "count": 6,
+                    "url": "https://iptv-org.github.io/iptv/languages/cmn.m3u",
+                    "emoji": "🇨🇳"
+                },
+                {
+                    "name": "Montenegrin",
+                    "count": 6,
+                    "url": "https://iptv-org.github.io/iptv/languages/cnr.m3u",
+                    "emoji": "🇲🇪"
+                },
+                {
+                    "name": "Afrikaans",
+                    "count": 5,
+                    "url": "https://iptv-org.github.io/iptv/languages/afr.m3u",
+                    "emoji": "🇿🇦"
+                },
+                {
+                    "name": "Hausa",
+                    "count": 5,
+                    "url": "https://iptv-org.github.io/iptv/languages/hau.m3u",
+                    "emoji": "🇳🇬"
+                },
+                {
+                    "name": "Irish",
+                    "count": 5,
+                    "url": "https://iptv-org.github.io/iptv/languages/gle.m3u",
+                    "emoji": "🇮🇪"
+                },
+                {
+                    "name": "Lao",
+                    "count": 5,
+                    "url": "https://iptv-org.github.io/iptv/languages/lao.m3u",
+                    "emoji": "🇱🇦"
+                },
+                {
+                    "name": "Lingala",
+                    "count": 5,
+                    "url": "https://iptv-org.github.io/iptv/languages/lin.m3u",
+                    "emoji": "🇨🇩"
+                },
+                {
+                    "name": "Wolof",
+                    "count": 5,
+                    "url": "https://iptv-org.github.io/iptv/languages/wol.m3u",
+                    "emoji": "🇸🇳"
+                },
+                {
+                    "name": "Dimili",
+                    "count": 4,
+                    "url": "https://iptv-org.github.io/iptv/languages/zza.m3u",
+                    "emoji": "🇹🇷"
+                },
+                {
+                    "name": "Icelandic",
+                    "count": 4,
+                    "url": "https://iptv-org.github.io/iptv/languages/isl.m3u",
+                    "emoji": "🇮🇸"
+                },
+                {
+                    "name": "Romany",
+                    "count": 4,
+                    "url": "https://iptv-org.github.io/iptv/languages/rom.m3u",
+                    "emoji": "🇷🇴"
+                },
+                {
+                    "name": "Sundanese",
+                    "count": 4,
+                    "url": "https://iptv-org.github.io/iptv/languages/sun.m3u",
+                    "emoji": "🇮🇩"
+                },
+                {
+                    "name": "Gikuyu",
+                    "count": 3,
+                    "url": "https://iptv-org.github.io/iptv/languages/kik.m3u",
+                    "emoji": "🇰🇪"
+                },
+                {
+                    "name": "Makasar",
+                    "count": 3,
+                    "url": "https://iptv-org.github.io/iptv/languages/mak.m3u",
+                    "emoji": "🇮🇩"
+                },
+                {
+                    "name": "Maori",
+                    "count": 3,
+                    "url": "https://iptv-org.github.io/iptv/languages/mri.m3u",
+                    "emoji": "🇳🇿"
+                },
+                {
+                    "name": "Rundi",
+                    "count": 3,
+                    "url": "https://iptv-org.github.io/iptv/languages/run.m3u",
+                    "emoji": "🇧🇮"
+                },
+                {
+                    "name": "Yoruba",
+                    "count": 3,
+                    "url": "https://iptv-org.github.io/iptv/languages/yor.m3u",
+                    "emoji": "🇳🇬"
+                },
+                {
+                    "name": "Cebuano",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/ceb.m3u",
+                    "emoji": "🇵🇭"
+                },
+                {
+                    "name": "Chiga",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/cgg.m3u",
+                    "emoji": "🇺🇬"
+                },
+                {
+                    "name": "Filipino",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/fil.m3u",
+                    "emoji": "🇵🇭"
+                },
+                {
+                    "name": "Gaelic",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/gla.m3u",
+                    "emoji": "🇬🇧"
+                },
+                {
+                    "name": "Hmong",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/hmn.m3u",
+                    "emoji": "🇨🇳"
+                },
+                {
+                    "name": "Islander Creole English",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/icr.m3u",
+                    "emoji": "🇬🇧"
+                },
+                {
+                    "name": "Konkani (macrolanguage)",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/kok.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Latin",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/lat.m3u",
+                    "emoji": "🇻🇦"
+                },
+                {
+                    "name": "Mossi",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/mos.m3u",
+                    "emoji": "🇧🇫"
+                },
+                {
+                    "name": "Odia",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/ory.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Standard Arabic",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/arb.m3u",
+                    "emoji": "🇸🇦"
+                },
+                {
+                    "name": "Tamashek",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/tmh.m3u",
+                    "emoji": "🇲🇱"
+                },
+                {
+                    "name": "Tooro",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/ttj.m3u",
+                    "emoji": "🇺🇬"
+                },
+                {
+                    "name": "Uighur",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/uig.m3u",
+                    "emoji": "🇨🇳"
+                },
+                {
+                    "name": "Zarma",
+                    "count": 2,
+                    "url": "https://iptv-org.github.io/iptv/languages/dje.m3u",
+                    "emoji": "🇳🇪"
+                },
+                {
+                    "name": "Abkhazian",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/abk.m3u",
+                    "emoji": "🇬🇪"
+                },
+                {
+                    "name": "Acoli",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/ach.m3u",
+                    "emoji": "🇺🇬"
+                },
+                {
+                    "name": "Adhola",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/adh.m3u",
+                    "emoji": "🇺🇬"
+                },
+                {
+                    "name": "Afghan Sign Language",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/afg.m3u",
+                    "emoji": "🇦🇫"
+                },
+                {
+                    "name": "Ahom",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/aho.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Algerian Sign Language",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/asp.m3u",
+                    "emoji": "🇩🇿"
+                },
+                {
+                    "name": "Alur",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/alz.m3u",
+                    "emoji": "🇺🇬"
+                },
+                {
+                    "name": "Assyrian Neo-Aramaic",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/aii.m3u",
+                    "emoji": "🇮🇶"
+                },
+                {
+                    "name": "Ayizo Gbe",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/ayb.m3u",
+                    "emoji": "🇧🇯"
+                },
+                {
+                    "name": "Aymara",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/aym.m3u",
+                    "emoji": "🇧🇴"
+                },
+                {
+                    "name": "Bambara",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/bam.m3u",
+                    "emoji": "🇲🇱"
+                },
+                {
+                    "name": "Bashkir",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/bak.m3u",
+                    "emoji": "🇷🇺"
+                },
+                {
+                    "name": "Bisa",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/bib.m3u",
+                    "emoji": "🇧🇫"
+                },
+                {
+                    "name": "Buamu",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/box.m3u",
+                    "emoji": "🇧🇫"
+                },
+                {
+                    "name": "Central Atlas Tamazight",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/tzm.m3u",
+                    "emoji": "🇲🇦"
+                },
+                {
+                    "name": "Central Kurdish",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/ckb.m3u",
+                    "emoji": "🇮🇶"
+                },
+                {
+                    "name": "Chewa",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/nya.m3u",
+                    "emoji": "🇲🇼"
+                },
+                {
+                    "name": "Chhattisgarhi",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/hne.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Dholuo",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/luo.m3u",
+                    "emoji": "🇰🇪"
+                },
+                {
+                    "name": "Dyula",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/dyu.m3u",
+                    "emoji": "🇨🇮"
+                },
+                {
+                    "name": "Egyptian Arabic",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/arz.m3u",
+                    "emoji": "🇪🇬"
+                },
+                {
+                    "name": "Ewe",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/ewe.m3u",
+                    "emoji": "🇬🇭"
+                },
+                {
+                    "name": "Fataleka",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/far.m3u",
+                    "emoji": "🇸🇧"
+                },
+                {
+                    "name": "Fon",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/fon.m3u",
+                    "emoji": "🇧🇯"
+                },
+                {
+                    "name": "Fulah",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/ful.m3u",
+                    "emoji": "🇬🇳"
+                },
+                {
+                    "name": "Goan Konkani",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/gom.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Gourmanchéma",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/gux.m3u",
+                    "emoji": "🇧🇫"
+                },
+                {
+                    "name": "Guadeloupean Creole French",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/gcf.m3u",
+                    "emoji": "🇬🇵"
+                },
+                {
+                    "name": "Guarani",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/grn.m3u",
+                    "emoji": "🇵🇾"
+                },
+                {
+                    "name": "Hiri Motu",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/hmo.m3u",
+                    "emoji": "🇵🇬"
+                },
+                {
+                    "name": "Huizhou Chinese",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/czh.m3u",
+                    "emoji": "🇨🇳"
+                },
+                {
+                    "name": "Inuktitut",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/iku.m3u",
+                    "emoji": "🇨🇦"
+                },
+                {
+                    "name": "Isekiri",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/its.m3u",
+                    "emoji": "🇳🇬"
+                },
+                {
+                    "name": "Kabiyè",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/kbp.m3u",
+                    "emoji": "🇹🇬"
+                },
+                {
+                    "name": "Kabyle",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/kab.m3u",
+                    "emoji": "🇩🇿"
+                },
+                {
+                    "name": "Kapampangan",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/pam.m3u",
+                    "emoji": "🇵🇭"
+                },
+                {
+                    "name": "Khorasani Turkish",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/kmz.m3u",
+                    "emoji": "🇮🇷"
+                },
+                {
+                    "name": "Kituba (Congo)",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/mkw.m3u",
+                    "emoji": "🇨🇩"
+                },
+                {
+                    "name": "Konabéré",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/bbo.m3u",
+                    "emoji": "🇧🇫"
+                },
+                {
+                    "name": "Kongo",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/kon.m3u",
+                    "emoji": "🇨🇩"
+                },
+                {
+                    "name": "Konzo",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/koo.m3u",
+                    "emoji": "🇨🇩"
+                },
+                {
+                    "name": "Kumam",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/kdi.m3u",
+                    "emoji": "🇺🇬"
+                },
+                {
+                    "name": "Lahnda",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/lah.m3u",
+                    "emoji": "🇵🇰"
+                },
+                {
+                    "name": "Lango (Uganda)",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/laj.m3u",
+                    "emoji": "🇺🇬"
+                },
+                {
+                    "name": "Lobi",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/lob.m3u",
+                    "emoji": "🇧🇫"
+                },
+                {
+                    "name": "Luba-Lulua",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/lua.m3u",
+                    "emoji": "🇨🇩"
+                },
+                {
+                    "name": "Lushai",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/lus.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Lyélé",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/lee.m3u",
+                    "emoji": "🇧🇫"
+                },
+                {
+                    "name": "Mandinka",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/mnk.m3u",
+                    "emoji": "🇬🇲"
+                },
+                {
+                    "name": "Marka",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/rkm.m3u",
+                    "emoji": "🇧🇫"
+                },
+                {
+                    "name": "Matya Samo",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/stj.m3u",
+                    "emoji": "🇨🇲"
+                },
+                {
+                    "name": "Maya Samo",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/sym.m3u",
+                    "emoji": "🇨🇲"
+                },
+                {
+                    "name": "Min Nan Chinese",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/nan.m3u",
+                    "emoji": "🇨🇳"
+                },
+                {
+                    "name": "Moroccan Sign Language",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/xms.m3u",
+                    "emoji": "🇲🇦"
+                },
+                {
+                    "name": "Northern Dagara",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/dgi.m3u",
+                    "emoji": "🇬🇭"
+                },
+                {
+                    "name": "Nyankole",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/nyn.m3u",
+                    "emoji": "🇺🇬"
+                },
+                {
+                    "name": "Nyoro",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/nyo.m3u",
+                    "emoji": "🇺🇬"
+                },
+                {
+                    "name": "Paraguayan Guaraní",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/gug.m3u",
+                    "emoji": "🇵🇾"
+                },
+                {
+                    "name": "Pulaar",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/fuc.m3u",
+                    "emoji": "🇸🇳"
+                },
+                {
+                    "name": "Quechua",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/que.m3u",
+                    "emoji": "🇵🇪"
+                },
+                {
+                    "name": "Saint Lucian Creole French",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/acf.m3u",
+                    "emoji": "🇱🇨"
+                },
+                {
+                    "name": "Samoan",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/smo.m3u",
+                    "emoji": "🇼🇸"
+                },
+                {
+                    "name": "Santali",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/sat.m3u",
+                    "emoji": "🇮🇳"
+                },
+                {
+                    "name": "Serrano",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/ser.m3u",
+                    "emoji": "🇺🇸"
+                },
+                {
+                    "name": "Sicilian",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/scn.m3u",
+                    "emoji": "🇮🇹"
+                },
+                {
+                    "name": "Sindhi",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/snd.m3u",
+                    "emoji": "🇵🇰"
+                },
+                {
+                    "name": "South African Sign Language",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/sfs.m3u",
+                    "emoji": "🇿🇦"
+                },
+                {
+                    "name": "South Ndebele",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/nbl.m3u",
+                    "emoji": "🇿🇦"
+                },
+                {
+                    "name": "Southern Samo",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/sbd.m3u",
+                    "emoji": "🇨🇲"
+                },
+                {
+                    "name": "Swati",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/ssw.m3u",
+                    "emoji": "🇸🇿"
+                },
+                {
+                    "name": "Tachawit",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/shy.m3u",
+                    "emoji": "🇩🇿"
+                },
+                {
+                    "name": "Tachelhit",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/shi.m3u",
+                    "emoji": "🇲🇦"
+                },
+                {
+                    "name": "Tamasheq",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/taq.m3u",
+                    "emoji": "🇲🇱"
+                },
+                {
+                    "name": "Tarifit",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/rif.m3u",
+                    "emoji": "🇲🇦"
+                },
+                {
+                    "name": "Tatar",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/tat.m3u",
+                    "emoji": "🇷🇺"
+                },
+                {
+                    "name": "Tibetan",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/bod.m3u",
+                    "emoji": "🇨🇳"
+                },
+                {
+                    "name": "Tigre",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/tig.m3u",
+                    "emoji": "🇪🇷"
+                },
+                {
+                    "name": "Tigrinya",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/tir.m3u",
+                    "emoji": "🇪🇷"
+                },
+                {
+                    "name": "Tok Pisin",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/tpi.m3u",
+                    "emoji": "🇵🇬"
+                },
+                {
+                    "name": "Tsonga",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/tso.m3u",
+                    "emoji": "🇲🇿"
+                },
+                {
+                    "name": "Venda",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/ven.m3u",
+                    "emoji": "🇿🇦"
+                },
+                {
+                    "name": "Vincentian Creole English",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/svc.m3u",
+                    "emoji": "🇻🇨"
+                },
+                {
+                    "name": "Welsh",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/cym.m3u",
+                    "emoji": "🇬🇧"
+                },
+                {
+                    "name": "Western Frisian",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/fry.m3u",
+                    "emoji": "🇳🇱"
+                },
+                {
+                    "name": "Xhosa",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/xho.m3u",
+                    "emoji": "🇿🇦"
+                },
+                {
+                    "name": "Yakut",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/sah.m3u",
+                    "emoji": "🇷🇺"
+                },
+                {
+                    "name": "Yucatec Maya",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/yua.m3u",
+                    "emoji": "🇲🇽"
+                },
+                {
+                    "name": "Zulu",
+                    "count": 1,
+                    "url": "https://iptv-org.github.io/iptv/languages/zul.m3u",
+                    "emoji": "🇿🇦"
+                }
+            ]
+        },
+        "area": {
+            "title": "Areas",
+            "groups": {
+                "countries": {
+                    "title": "Countries",
+                    "items": [
+                        {
+                            "name": "🇦🇫 Afghanistan",
+                            "flag": "🇦🇫",
+                            "url": "https://iptv-org.github.io/iptv/countries/af.m3u"
+                        },
+                        {
+                            "name": "🇦🇱 Albania",
+                            "flag": "🇦🇱",
+                            "url": "https://iptv-org.github.io/iptv/countries/al.m3u"
+                        },
+                        {
+                            "name": "🇩🇿 Algeria",
+                            "flag": "🇩🇿",
+                            "url": "https://iptv-org.github.io/iptv/countries/dz.m3u"
+                        },
+                        {
+                            "name": "🇦🇩 Andorra",
+                            "flag": "🇦🇩",
+                            "url": "https://iptv-org.github.io/iptv/countries/ad.m3u"
+                        },
+                        {
+                            "name": "🇦🇴 Angola",
+                            "flag": "🇦🇴",
+                            "url": "https://iptv-org.github.io/iptv/countries/ao.m3u"
+                        },
+                        {
+                            "name": "🇦🇬 Antigua and Barbuda",
+                            "flag": "🇦🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/ag.m3u"
+                        },
+                        {
+                            "name": "🇦🇷 Argentina",
+                            "flag": "🇦🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/ar.m3u"
+                        },
+                        {
+                            "name": "🇦🇲 Armenia",
+                            "flag": "🇦🇲",
+                            "url": "https://iptv-org.github.io/iptv/countries/am.m3u"
+                        },
+                        {
+                            "name": "🇦🇼 Aruba",
+                            "flag": "🇦🇼",
+                            "url": "https://iptv-org.github.io/iptv/countries/aw.m3u"
+                        },
+                        {
+                            "name": "🇦🇺 Australia",
+                            "flag": "🇦🇺",
+                            "url": "https://iptv-org.github.io/iptv/countries/au.m3u"
+                        },
+                        {
+                            "name": "🇦🇹 Austria",
+                            "flag": "🇦🇹",
+                            "url": "https://iptv-org.github.io/iptv/countries/at.m3u"
+                        },
+                        {
+                            "name": "🇦🇿 Azerbaijan",
+                            "flag": "🇦🇿",
+                            "url": "https://iptv-org.github.io/iptv/countries/az.m3u"
+                        },
+                        {
+                            "name": "🇧🇸 Bahamas",
+                            "flag": "🇧🇸",
+                            "url": "https://iptv-org.github.io/iptv/countries/bs.m3u"
+                        },
+                        {
+                            "name": "🇧🇭 Bahrain",
+                            "flag": "🇧🇭",
+                            "url": "https://iptv-org.github.io/iptv/countries/bh.m3u"
+                        },
+                        {
+                            "name": "🇧🇩 Bangladesh",
+                            "flag": "🇧🇩",
+                            "url": "https://iptv-org.github.io/iptv/countries/bd.m3u"
+                        },
+                        {
+                            "name": "🇧🇧 Barbados",
+                            "flag": "🇧🇧",
+                            "url": "https://iptv-org.github.io/iptv/countries/bb.m3u"
+                        },
+                        {
+                            "name": "🇧🇾 Belarus",
+                            "flag": "🇧🇾",
+                            "url": "https://iptv-org.github.io/iptv/countries/by.m3u"
+                        },
+                        {
+                            "name": "🇧🇪 Belgium",
+                            "flag": "🇧🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/be.m3u"
+                        },
+                        {
+                            "name": "🇧🇿 Belize",
+                            "flag": "🇧🇿",
+                            "url": "https://iptv-org.github.io/iptv/countries/bz.m3u"
+                        },
+                        {
+                            "name": "🇧🇯 Benin",
+                            "flag": "🇧🇯",
+                            "url": "https://iptv-org.github.io/iptv/countries/bj.m3u"
+                        },
+                        {
+                            "name": "🇧🇴 Bolivia",
+                            "flag": "🇧🇴",
+                            "url": "https://iptv-org.github.io/iptv/countries/bo.m3u"
+                        },
+                        {
+                            "name": "🇧🇶 Bonaire",
+                            "flag": "🇧🇶",
+                            "url": "https://iptv-org.github.io/iptv/countries/bq.m3u"
+                        },
+                        {
+                            "name": "🇧🇦 Bosnia and Herzegovina",
+                            "flag": "🇧🇦",
+                            "url": "https://iptv-org.github.io/iptv/countries/ba.m3u"
+                        },
+                        {
+                            "name": "🇧🇷 Brazil",
+                            "flag": "🇧🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/br.m3u"
+                        },
+                        {
+                            "name": "🇻🇬 British Virgin Islands",
+                            "flag": "🇻🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/vg.m3u"
+                        },
+                        {
+                            "name": "🇧🇳 Brunei",
+                            "flag": "🇧🇳",
+                            "url": "https://iptv-org.github.io/iptv/countries/bn.m3u"
+                        },
+                        {
+                            "name": "🇧🇬 Bulgaria",
+                            "flag": "🇧🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/bg.m3u"
+                        },
+                        {
+                            "name": "🇧🇫 Burkina Faso",
+                            "flag": "🇧🇫",
+                            "url": "https://iptv-org.github.io/iptv/countries/bf.m3u"
+                        },
+                        {
+                            "name": "🇧🇮 Burundi",
+                            "flag": "🇧🇮",
+                            "url": "https://iptv-org.github.io/iptv/countries/bi.m3u"
+                        },
+                        {
+                            "name": "🇰🇭 Cambodia",
+                            "flag": "🇰🇭",
+                            "url": "https://iptv-org.github.io/iptv/countries/kh.m3u"
+                        },
+                        {
+                            "name": "🇨🇲 Cameroon",
+                            "flag": "🇨🇲",
+                            "url": "https://iptv-org.github.io/iptv/countries/cm.m3u"
+                        },
+                        {
+                            "name": "🇨🇦 Canada",
+                            "flag": "🇨🇦",
+                            "url": "https://iptv-org.github.io/iptv/countries/ca.m3u"
+                        },
+                        {
+                            "name": "🇨🇻 Cape Verde",
+                            "flag": "🇨🇻",
+                            "url": "https://iptv-org.github.io/iptv/countries/cv.m3u"
+                        },
+                        {
+                            "name": "🇹🇩 Chad",
+                            "flag": "🇹🇩",
+                            "url": "https://iptv-org.github.io/iptv/countries/td.m3u"
+                        },
+                        {
+                            "name": "🇨🇱 Chile",
+                            "flag": "🇨🇱",
+                            "url": "https://iptv-org.github.io/iptv/countries/cl.m3u"
+                        },
+                        {
+                            "name": "🇨🇳 China",
+                            "flag": "🇨🇳",
+                            "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
+                        },
+                        {
+                            "name": "🇨🇴 Colombia",
+                            "flag": "🇨🇴",
+                            "url": "https://iptv-org.github.io/iptv/countries/co.m3u"
+                        },
+                        {
+                            "name": "🇰🇲 Comoros",
+                            "flag": "🇰🇲",
+                            "url": "https://iptv-org.github.io/iptv/countries/km.m3u"
+                        },
+                        {
+                            "name": "🇨🇷 Costa Rica",
+                            "flag": "🇨🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/cr.m3u"
+                        },
+                        {
+                            "name": "🇭🇷 Croatia",
+                            "flag": "🇭🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/hr.m3u"
+                        },
+                        {
+                            "name": "🇨🇺 Cuba",
+                            "flag": "🇨🇺",
+                            "url": "https://iptv-org.github.io/iptv/countries/cu.m3u"
+                        },
+                        {
+                            "name": "🇨🇼 Curacao",
+                            "flag": "🇨🇼",
+                            "url": "https://iptv-org.github.io/iptv/countries/cw.m3u"
+                        },
+                        {
+                            "name": "🇨🇾 Cyprus",
+                            "flag": "🇨🇾",
+                            "url": "https://iptv-org.github.io/iptv/countries/cy.m3u"
+                        },
+                        {
+                            "name": "🇨🇿 Czech Republic",
+                            "flag": "🇨🇿",
+                            "url": "https://iptv-org.github.io/iptv/countries/cz.m3u"
+                        },
+                        {
+                            "name": "🇨🇩 Democratic Republic of the Congo",
+                            "flag": "🇨🇩",
+                            "url": "https://iptv-org.github.io/iptv/countries/cd.m3u"
+                        },
+                        {
+                            "name": "🇩🇰 Denmark",
+                            "flag": "🇩🇰",
+                            "url": "https://iptv-org.github.io/iptv/countries/dk.m3u"
+                        },
+                        {
+                            "name": "🇩🇴 Dominican Republic",
+                            "flag": "🇩🇴",
+                            "url": "https://iptv-org.github.io/iptv/countries/do.m3u"
+                        },
+                        {
+                            "name": "🇪🇨 Ecuador",
+                            "flag": "🇪🇨",
+                            "url": "https://iptv-org.github.io/iptv/countries/ec.m3u"
+                        },
+                        {
+                            "name": "🇪🇬 Egypt",
+                            "flag": "🇪🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/eg.m3u"
+                        },
+                        {
+                            "name": "🇸🇻 El Salvador",
+                            "flag": "🇸🇻",
+                            "url": "https://iptv-org.github.io/iptv/countries/sv.m3u"
+                        },
+                        {
+                            "name": "🇬🇶 Equatorial Guinea",
+                            "flag": "🇬🇶",
+                            "url": "https://iptv-org.github.io/iptv/countries/gq.m3u"
+                        },
+                        {
+                            "name": "🇪🇷 Eritrea",
+                            "flag": "🇪🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/er.m3u"
+                        },
+                        {
+                            "name": "🇪🇪 Estonia",
+                            "flag": "🇪🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/ee.m3u"
+                        },
+                        {
+                            "name": "🇪🇹 Ethiopia",
+                            "flag": "🇪🇹",
+                            "url": "https://iptv-org.github.io/iptv/countries/et.m3u"
+                        },
+                        {
+                            "name": "🇫🇯 Fiji",
+                            "flag": "🇫🇯",
+                            "url": "https://iptv-org.github.io/iptv/countries/fj.m3u"
+                        },
+                        {
+                            "name": "🇫🇮 Finland",
+                            "flag": "🇫🇮",
+                            "url": "https://iptv-org.github.io/iptv/countries/fi.m3u"
+                        },
+                        {
+                            "name": "🇫🇷 France",
+                            "flag": "🇫🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/fr.m3u"
+                        },
+                        {
+                            "name": "🇬🇫 French Guiana",
+                            "flag": "🇬🇫",
+                            "url": "https://iptv-org.github.io/iptv/countries/gf.m3u"
+                        },
+                        {
+                            "name": "🇵🇫 French Polynesia",
+                            "flag": "🇵🇫",
+                            "url": "https://iptv-org.github.io/iptv/countries/pf.m3u"
+                        },
+                        {
+                            "name": "🇬🇲 Gambia",
+                            "flag": "🇬🇲",
+                            "url": "https://iptv-org.github.io/iptv/countries/gm.m3u"
+                        },
+                        {
+                            "name": "🇬🇪 Georgia",
+                            "flag": "🇬🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/ge.m3u"
+                        },
+                        {
+                            "name": "🇩🇪 Germany",
+                            "flag": "🇩🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/de.m3u"
+                        },
+                        {
+                            "name": "🇬🇭 Ghana",
+                            "flag": "🇬🇭",
+                            "url": "https://iptv-org.github.io/iptv/countries/gh.m3u"
+                        },
+                        {
+                            "name": "🇬🇷 Greece",
+                            "flag": "🇬🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/gr.m3u"
+                        },
+                        {
+                            "name": "🇬🇵 Guadeloupe",
+                            "flag": "🇬🇵",
+                            "url": "https://iptv-org.github.io/iptv/countries/gp.m3u"
+                        },
+                        {
+                            "name": "🇬🇺 Guam",
+                            "flag": "🇬🇺",
+                            "url": "https://iptv-org.github.io/iptv/countries/gu.m3u"
+                        },
+                        {
+                            "name": "🇬🇹 Guatemala",
+                            "flag": "🇬🇹",
+                            "url": "https://iptv-org.github.io/iptv/countries/gt.m3u"
+                        },
+                        {
+                            "name": "🇬🇬 Guernsey",
+                            "flag": "🇬🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/gg.m3u"
+                        },
+                        {
+                            "name": "🇬🇳 Guinea",
+                            "flag": "🇬🇳",
+                            "url": "https://iptv-org.github.io/iptv/countries/gn.m3u"
+                        },
+                        {
+                            "name": "🇬🇾 Guyana",
+                            "flag": "🇬🇾",
+                            "url": "https://iptv-org.github.io/iptv/countries/gy.m3u"
+                        },
+                        {
+                            "name": "🇭🇹 Haiti",
+                            "flag": "🇭🇹",
+                            "url": "https://iptv-org.github.io/iptv/countries/ht.m3u"
+                        },
+                        {
+                            "name": "🇭🇳 Honduras",
+                            "flag": "🇭🇳",
+                            "url": "https://iptv-org.github.io/iptv/countries/hn.m3u"
+                        },
+                        {
+                            "name": "🇭🇰 Hong Kong",
+                            "flag": "🇭🇰",
+                            "url": "https://iptv-org.github.io/iptv/countries/hk.m3u"
+                        },
+                        {
+                            "name": "🇭🇺 Hungary",
+                            "flag": "🇭🇺",
+                            "url": "https://iptv-org.github.io/iptv/countries/hu.m3u"
+                        },
+                        {
+                            "name": "🇮🇸 Iceland",
+                            "flag": "🇮🇸",
+                            "url": "https://iptv-org.github.io/iptv/countries/is.m3u"
+                        },
+                        {
+                            "name": "🇮🇳 India",
+                            "flag": "🇮🇳",
+                            "url": "https://iptv-org.github.io/iptv/countries/in.m3u"
+                        },
+                        {
+                            "name": "🇮🇩 Indonesia",
+                            "flag": "🇮🇩",
+                            "url": "https://iptv-org.github.io/iptv/countries/id.m3u"
+                        },
+                        {
+                            "name": "🇮🇷 Iran",
+                            "flag": "🇮🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/ir.m3u"
+                        },
+                        {
+                            "name": "🇮🇶 Iraq",
+                            "flag": "🇮🇶",
+                            "url": "https://iptv-org.github.io/iptv/countries/iq.m3u"
+                        },
+                        {
+                            "name": "🇮🇪 Ireland",
+                            "flag": "🇮🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/ie.m3u"
+                        },
+                        {
+                            "name": "🇮🇱 Israel",
+                            "flag": "🇮🇱",
+                            "url": "https://iptv-org.github.io/iptv/countries/il.m3u"
+                        },
+                        {
+                            "name": "🇮🇹 Italy",
+                            "flag": "🇮🇹",
+                            "url": "https://iptv-org.github.io/iptv/countries/it.m3u"
+                        },
+                        {
+                            "name": "🇨🇮 Ivory Coast",
+                            "flag": "🇨🇮",
+                            "url": "https://iptv-org.github.io/iptv/countries/ci.m3u"
+                        },
+                        {
+                            "name": "🇯🇲 Jamaica",
+                            "flag": "🇯🇲",
+                            "url": "https://iptv-org.github.io/iptv/countries/jm.m3u"
+                        },
+                        {
+                            "name": "🇯🇵 Japan",
+                            "flag": "🇯🇵",
+                            "url": "https://iptv-org.github.io/iptv/countries/jp.m3u"
+                        },
+                        {
+                            "name": "🇯🇴 Jordan",
+                            "flag": "🇯🇴",
+                            "url": "https://iptv-org.github.io/iptv/countries/jo.m3u"
+                        },
+                        {
+                            "name": "🇰🇿 Kazakhstan",
+                            "flag": "🇰🇿",
+                            "url": "https://iptv-org.github.io/iptv/countries/kz.m3u"
+                        },
+                        {
+                            "name": "🇰🇪 Kenya",
+                            "flag": "🇰🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/ke.m3u"
+                        },
+                        {
+                            "name": "🇽🇰 Kosovo",
+                            "flag": "🇽🇰",
+                            "url": "https://iptv-org.github.io/iptv/countries/xk.m3u"
+                        },
+                        {
+                            "name": "🇰🇼 Kuwait",
+                            "flag": "🇰🇼",
+                            "url": "https://iptv-org.github.io/iptv/countries/kw.m3u"
+                        },
+                        {
+                            "name": "🇰🇬 Kyrgyzstan",
+                            "flag": "🇰🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/kg.m3u"
+                        },
+                        {
+                            "name": "🇱🇦 Laos",
+                            "flag": "🇱🇦",
+                            "url": "https://iptv-org.github.io/iptv/countries/la.m3u"
+                        },
+                        {
+                            "name": "🇱🇻 Latvia",
+                            "flag": "🇱🇻",
+                            "url": "https://iptv-org.github.io/iptv/countries/lv.m3u"
+                        },
+                        {
+                            "name": "🇱🇧 Lebanon",
+                            "flag": "🇱🇧",
+                            "url": "https://iptv-org.github.io/iptv/countries/lb.m3u"
+                        },
+                        {
+                            "name": "🇱🇾 Libya",
+                            "flag": "🇱🇾",
+                            "url": "https://iptv-org.github.io/iptv/countries/ly.m3u"
+                        },
+                        {
+                            "name": "🇱🇮 Liechtenstein",
+                            "flag": "🇱🇮",
+                            "url": "https://iptv-org.github.io/iptv/countries/li.m3u"
+                        },
+                        {
+                            "name": "🇱🇹 Lithuania",
+                            "flag": "🇱🇹",
+                            "url": "https://iptv-org.github.io/iptv/countries/lt.m3u"
+                        },
+                        {
+                            "name": "🇱🇺 Luxembourg",
+                            "flag": "🇱🇺",
+                            "url": "https://iptv-org.github.io/iptv/countries/lu.m3u"
+                        },
+                        {
+                            "name": "🇲🇴 Macao",
+                            "flag": "🇲🇴",
+                            "url": "https://iptv-org.github.io/iptv/countries/mo.m3u"
+                        },
+                        {
+                            "name": "🇲🇬 Madagascar",
+                            "flag": "🇲🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/mg.m3u"
+                        },
+                        {
+                            "name": "🇲🇼 Malawi",
+                            "flag": "🇲🇼",
+                            "url": "https://iptv-org.github.io/iptv/countries/mw.m3u"
+                        },
+                        {
+                            "name": "🇲🇾 Malaysia",
+                            "flag": "🇲🇾",
+                            "url": "https://iptv-org.github.io/iptv/countries/my.m3u"
+                        },
+                        {
+                            "name": "🇲🇻 Maldives",
+                            "flag": "🇲🇻",
+                            "url": "https://iptv-org.github.io/iptv/countries/mv.m3u"
+                        },
+                        {
+                            "name": "🇲🇱 Mali",
+                            "flag": "🇲🇱",
+                            "url": "https://iptv-org.github.io/iptv/countries/ml.m3u"
+                        },
+                        {
+                            "name": "🇲🇹 Malta",
+                            "flag": "🇲🇹",
+                            "url": "https://iptv-org.github.io/iptv/countries/mt.m3u"
+                        },
+                        {
+                            "name": "🇲🇶 Martinique",
+                            "flag": "🇲🇶",
+                            "url": "https://iptv-org.github.io/iptv/countries/mq.m3u"
+                        },
+                        {
+                            "name": "🇲🇷 Mauritania",
+                            "flag": "🇲🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/mr.m3u"
+                        },
+                        {
+                            "name": "🇲🇺 Mauritius",
+                            "flag": "🇲🇺",
+                            "url": "https://iptv-org.github.io/iptv/countries/mu.m3u"
+                        },
+                        {
+                            "name": "🇲🇽 Mexico",
+                            "flag": "🇲🇽",
+                            "url": "https://iptv-org.github.io/iptv/countries/mx.m3u"
+                        },
+                        {
+                            "name": "🇲🇩 Moldova",
+                            "flag": "🇲🇩",
+                            "url": "https://iptv-org.github.io/iptv/countries/md.m3u"
+                        },
+                        {
+                            "name": "🇲🇨 Monaco",
+                            "flag": "🇲🇨",
+                            "url": "https://iptv-org.github.io/iptv/countries/mc.m3u"
+                        },
+                        {
+                            "name": "🇲🇳 Mongolia",
+                            "flag": "🇲🇳",
+                            "url": "https://iptv-org.github.io/iptv/countries/mn.m3u"
+                        },
+                        {
+                            "name": "🇲🇪 Montenegro",
+                            "flag": "🇲🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/me.m3u"
+                        },
+                        {
+                            "name": "🇲🇦 Morocco",
+                            "flag": "🇲🇦",
+                            "url": "https://iptv-org.github.io/iptv/countries/ma.m3u"
+                        },
+                        {
+                            "name": "🇲🇿 Mozambique",
+                            "flag": "🇲🇿",
+                            "url": "https://iptv-org.github.io/iptv/countries/mz.m3u"
+                        },
+                        {
+                            "name": "🇲🇲 Myanmar",
+                            "flag": "🇲🇲",
+                            "url": "https://iptv-org.github.io/iptv/countries/mm.m3u"
+                        },
+                        {
+                            "name": "🇳🇦 Namibia",
+                            "flag": "🇳🇦",
+                            "url": "https://iptv-org.github.io/iptv/countries/na.m3u"
+                        },
+                        {
+                            "name": "🇳🇵 Nepal",
+                            "flag": "🇳🇵",
+                            "url": "https://iptv-org.github.io/iptv/countries/np.m3u"
+                        },
+                        {
+                            "name": "🇳🇱 Netherlands",
+                            "flag": "🇳🇱",
+                            "url": "https://iptv-org.github.io/iptv/countries/nl.m3u"
+                        },
+                        {
+                            "name": "🇳🇨 New Caledonia",
+                            "flag": "🇳🇨",
+                            "url": "https://iptv-org.github.io/iptv/countries/nc.m3u"
+                        },
+                        {
+                            "name": "🇳🇿 New Zealand",
+                            "flag": "🇳🇿",
+                            "url": "https://iptv-org.github.io/iptv/countries/nz.m3u"
+                        },
+                        {
+                            "name": "🇳🇮 Nicaragua",
+                            "flag": "🇳🇮",
+                            "url": "https://iptv-org.github.io/iptv/countries/ni.m3u"
+                        },
+                        {
+                            "name": "🇳🇪 Niger",
+                            "flag": "🇳🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/ne.m3u"
+                        },
+                        {
+                            "name": "🇳🇬 Nigeria",
+                            "flag": "🇳🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/ng.m3u"
+                        },
+                        {
+                            "name": "🇰🇵 North Korea",
+                            "flag": "🇰🇵",
+                            "url": "https://iptv-org.github.io/iptv/countries/kp.m3u"
+                        },
+                        {
+                            "name": "🇲🇰 North Macedonia",
+                            "flag": "🇲🇰",
+                            "url": "https://iptv-org.github.io/iptv/countries/mk.m3u"
+                        },
+                        {
+                            "name": "🇳🇴 Norway",
+                            "flag": "🇳🇴",
+                            "url": "https://iptv-org.github.io/iptv/countries/no.m3u"
+                        },
+                        {
+                            "name": "🇴🇲 Oman",
+                            "flag": "🇴🇲",
+                            "url": "https://iptv-org.github.io/iptv/countries/om.m3u"
+                        },
+                        {
+                            "name": "🇵🇰 Pakistan",
+                            "flag": "🇵🇰",
+                            "url": "https://iptv-org.github.io/iptv/countries/pk.m3u"
+                        },
+                        {
+                            "name": "🇵🇸 Palestine",
+                            "flag": "🇵🇸",
+                            "url": "https://iptv-org.github.io/iptv/countries/ps.m3u"
+                        },
+                        {
+                            "name": "🇵🇦 Panama",
+                            "flag": "🇵🇦",
+                            "url": "https://iptv-org.github.io/iptv/countries/pa.m3u"
+                        },
+                        {
+                            "name": "🇵🇬 Papua New Guinea",
+                            "flag": "🇵🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/pg.m3u"
+                        },
+                        {
+                            "name": "🇵🇾 Paraguay",
+                            "flag": "🇵🇾",
+                            "url": "https://iptv-org.github.io/iptv/countries/py.m3u"
+                        },
+                        {
+                            "name": "🇵🇪 Peru",
+                            "flag": "🇵🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/pe.m3u"
+                        },
+                        {
+                            "name": "🇵🇭 Philippines",
+                            "flag": "🇵🇭",
+                            "url": "https://iptv-org.github.io/iptv/countries/ph.m3u"
+                        },
+                        {
+                            "name": "🇵🇱 Poland",
+                            "flag": "🇵🇱",
+                            "url": "https://iptv-org.github.io/iptv/countries/pl.m3u"
+                        },
+                        {
+                            "name": "🇵🇹 Portugal",
+                            "flag": "🇵🇹",
+                            "url": "https://iptv-org.github.io/iptv/countries/pt.m3u"
+                        },
+                        {
+                            "name": "🇵🇷 Puerto Rico",
+                            "flag": "🇵🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/pr.m3u"
+                        },
+                        {
+                            "name": "🇶🇦 Qatar",
+                            "flag": "🇶🇦",
+                            "url": "https://iptv-org.github.io/iptv/countries/qa.m3u"
+                        },
+                        {
+                            "name": "🇨🇬 Republic of the Congo",
+                            "flag": "🇨🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/cg.m3u"
+                        },
+                        {
+                            "name": "🇷🇪 Reunion",
+                            "flag": "🇷🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/re.m3u"
+                        },
+                        {
+                            "name": "🇷🇴 Romania",
+                            "flag": "🇷🇴",
+                            "url": "https://iptv-org.github.io/iptv/countries/ro.m3u"
+                        },
+                        {
+                            "name": "🇷🇺 Russia",
+                            "flag": "🇷🇺",
+                            "url": "https://iptv-org.github.io/iptv/countries/ru.m3u"
+                        },
+                        {
+                            "name": "🇷🇼 Rwanda",
+                            "flag": "🇷🇼",
+                            "url": "https://iptv-org.github.io/iptv/countries/rw.m3u"
+                        },
+                        {
+                            "name": "🇰🇳 Saint Kitts and Nevis",
+                            "flag": "🇰🇳",
+                            "url": "https://iptv-org.github.io/iptv/countries/kn.m3u"
+                        },
+                        {
+                            "name": "🇱🇨 Saint Lucia",
+                            "flag": "🇱🇨",
+                            "url": "https://iptv-org.github.io/iptv/countries/lc.m3u"
+                        },
+                        {
+                            "name": "🇻🇨 Saint Vincent and the Grenadines",
+                            "flag": "🇻🇨",
+                            "url": "https://iptv-org.github.io/iptv/countries/vc.m3u"
+                        },
+                        {
+                            "name": "🇼🇸 Samoa",
+                            "flag": "🇼🇸",
+                            "url": "https://iptv-org.github.io/iptv/countries/ws.m3u"
+                        },
+                        {
+                            "name": "🇸🇲 San Marino",
+                            "flag": "🇸🇲",
+                            "url": "https://iptv-org.github.io/iptv/countries/sm.m3u"
+                        },
+                        {
+                            "name": "🇸🇦 Saudi Arabia",
+                            "flag": "🇸🇦",
+                            "url": "https://iptv-org.github.io/iptv/countries/sa.m3u"
+                        },
+                        {
+                            "name": "🇸🇳 Senegal",
+                            "flag": "🇸🇳",
+                            "url": "https://iptv-org.github.io/iptv/countries/sn.m3u"
+                        },
+                        {
+                            "name": "🇷🇸 Serbia",
+                            "flag": "🇷🇸",
+                            "url": "https://iptv-org.github.io/iptv/countries/rs.m3u"
+                        },
+                        {
+                            "name": "🇸🇱 Sierra Leone",
+                            "flag": "🇸🇱",
+                            "url": "https://iptv-org.github.io/iptv/countries/sl.m3u"
+                        },
+                        {
+                            "name": "🇸🇬 Singapore",
+                            "flag": "🇸🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/sg.m3u"
+                        },
+                        {
+                            "name": "🇸🇽 Sint Maarten",
+                            "flag": "🇸🇽",
+                            "url": "https://iptv-org.github.io/iptv/countries/sx.m3u"
+                        },
+                        {
+                            "name": "🇸🇰 Slovakia",
+                            "flag": "🇸🇰",
+                            "url": "https://iptv-org.github.io/iptv/countries/sk.m3u"
+                        },
+                        {
+                            "name": "🇸🇮 Slovenia",
+                            "flag": "🇸🇮",
+                            "url": "https://iptv-org.github.io/iptv/countries/si.m3u"
+                        },
+                        {
+                            "name": "🇸🇴 Somalia",
+                            "flag": "🇸🇴",
+                            "url": "https://iptv-org.github.io/iptv/countries/so.m3u"
+                        },
+                        {
+                            "name": "🇿🇦 South Africa",
+                            "flag": "🇿🇦",
+                            "url": "https://iptv-org.github.io/iptv/countries/za.m3u"
+                        },
+                        {
+                            "name": "🇰🇷 South Korea",
+                            "flag": "🇰🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/kr.m3u"
+                        },
+                        {
+                            "name": "🇪🇸 Spain",
+                            "flag": "🇪🇸",
+                            "url": "https://iptv-org.github.io/iptv/countries/es.m3u"
+                        },
+                        {
+                            "name": "🇱🇰 Sri Lanka",
+                            "flag": "🇱🇰",
+                            "url": "https://iptv-org.github.io/iptv/countries/lk.m3u"
+                        },
+                        {
+                            "name": "🇸🇩 Sudan",
+                            "flag": "🇸🇩",
+                            "url": "https://iptv-org.github.io/iptv/countries/sd.m3u"
+                        },
+                        {
+                            "name": "🇸🇷 Suriname",
+                            "flag": "🇸🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/sr.m3u"
+                        },
+                        {
+                            "name": "🇸🇪 Sweden",
+                            "flag": "🇸🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/se.m3u"
+                        },
+                        {
+                            "name": "🇨🇭 Switzerland",
+                            "flag": "🇨🇭",
+                            "url": "https://iptv-org.github.io/iptv/countries/ch.m3u"
+                        },
+                        {
+                            "name": "🇸🇾 Syria",
+                            "flag": "🇸🇾",
+                            "url": "https://iptv-org.github.io/iptv/countries/sy.m3u"
+                        },
+                        {
+                            "name": "🇹🇼 Taiwan",
+                            "flag": "🇹🇼",
+                            "url": "https://iptv-org.github.io/iptv/countries/tw.m3u"
+                        },
+                        {
+                            "name": "🇹🇯 Tajikistan",
+                            "flag": "🇹🇯",
+                            "url": "https://iptv-org.github.io/iptv/countries/tj.m3u"
+                        },
+                        {
+                            "name": "🇹🇿 Tanzania",
+                            "flag": "🇹🇿",
+                            "url": "https://iptv-org.github.io/iptv/countries/tz.m3u"
+                        },
+                        {
+                            "name": "🇹🇭 Thailand",
+                            "flag": "🇹🇭",
+                            "url": "https://iptv-org.github.io/iptv/countries/th.m3u"
+                        },
+                        {
+                            "name": "🇹🇬 Togo",
+                            "flag": "🇹🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/tg.m3u"
+                        },
+                        {
+                            "name": "🇹🇹 Trinidad and Tobago",
+                            "flag": "🇹🇹",
+                            "url": "https://iptv-org.github.io/iptv/countries/tt.m3u"
+                        },
+                        {
+                            "name": "🇹🇳 Tunisia",
+                            "flag": "🇹🇳",
+                            "url": "https://iptv-org.github.io/iptv/countries/tn.m3u"
+                        },
+                        {
+                            "name": "🇹🇷 Turkiye",
+                            "flag": "🇹🇷",
+                            "url": "https://iptv-org.github.io/iptv/countries/tr.m3u"
+                        },
+                        {
+                            "name": "🇹🇲 Turkmenistan",
+                            "flag": "🇹🇲",
+                            "url": "https://iptv-org.github.io/iptv/countries/tm.m3u"
+                        },
+                        {
+                            "name": "🇺🇬 Uganda",
+                            "flag": "🇺🇬",
+                            "url": "https://iptv-org.github.io/iptv/countries/ug.m3u"
+                        },
+                        {
+                            "name": "🇺🇦 Ukraine",
+                            "flag": "🇺🇦",
+                            "url": "https://iptv-org.github.io/iptv/countries/ua.m3u"
+                        },
+                        {
+                            "name": "🇦🇪 United Arab Emirates",
+                            "flag": "🇦🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/ae.m3u"
+                        },
+                        {
+                            "name": "🇬🇧 United Kingdom",
+                            "flag": "🇬🇧",
+                            "url": "https://iptv-org.github.io/iptv/countries/uk.m3u"
+                        },
+                        {
+                            "name": "🇺🇸 United States",
+                            "flag": "🇺🇸",
+                            "url": "https://iptv-org.github.io/iptv/countries/us.m3u"
+                        },
+                        {
+                            "name": "🇺🇾 Uruguay",
+                            "flag": "🇺🇾",
+                            "url": "https://iptv-org.github.io/iptv/countries/uy.m3u"
+                        },
+                        {
+                            "name": "🇺🇿 Uzbekistan",
+                            "flag": "🇺🇿",
+                            "url": "https://iptv-org.github.io/iptv/countries/uz.m3u"
+                        },
+                        {
+                            "name": "🇻🇦 Vatican City",
+                            "flag": "🇻🇦",
+                            "url": "https://iptv-org.github.io/iptv/countries/va.m3u"
+                        },
+                        {
+                            "name": "🇻🇪 Venezuela",
+                            "flag": "🇻🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/ve.m3u"
+                        },
+                        {
+                            "name": "🇻🇳 Vietnam",
+                            "flag": "🇻🇳",
+                            "url": "https://iptv-org.github.io/iptv/countries/vn.m3u"
+                        },
+                        {
+                            "name": "🇪🇭 Western Sahara",
+                            "flag": "🇪🇭",
+                            "url": "https://iptv-org.github.io/iptv/countries/eh.m3u"
+                        },
+                        {
+                            "name": "🇾🇪 Yemen",
+                            "flag": "🇾🇪",
+                            "url": "https://iptv-org.github.io/iptv/countries/ye.m3u"
+                        },
+                        {
+                            "name": "🇿🇼 Zimbabwe",
+                            "flag": "🇿🇼",
+                            "url": "https://iptv-org.github.io/iptv/countries/zw.m3u"
+                        },
+                        {
+                            "name": "🌐 International",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/countries/int.m3u"
+                        },
+                        {
+                            "name": "Undefined",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/countries/undefined.m3u"
+                        }
+                    ]
+                },
+                "regions": {
+                    "title": "Regions",
+                    "items": [
+                        {
+                            "name": "Africa",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/afr.m3u"
+                        },
+                        {
+                            "name": "Americas",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/amer.m3u"
+                        },
+                        {
+                            "name": "Arab world",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/arab.m3u"
+                        },
+                        {
+                            "name": "Asia",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/asia.m3u"
+                        },
+                        {
+                            "name": "Asia-Pacific",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/apac.m3u"
+                        },
+                        {
+                            "name": "Association of Southeast Asian Nations",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/asean.m3u"
+                        },
+                        {
+                            "name": "Balkan",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/balkan.m3u"
+                        },
+                        {
+                            "name": "Benelux",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/benelux.m3u"
+                        },
+                        {
+                            "name": "Caribbean",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/carib.m3u"
+                        },
+                        {
+                            "name": "Central America",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/cenamer.m3u"
+                        },
+                        {
+                            "name": "Central and Eastern Europe",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/cee.m3u"
+                        },
+                        {
+                            "name": "Central Asia",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/cas.m3u"
+                        },
+                        {
+                            "name": "Central Europe",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/ceu.m3u"
+                        },
+                        {
+                            "name": "Commonwealth of Independent States",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/cis.m3u"
+                        },
+                        {
+                            "name": "East Africa",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/eaf.m3u"
+                        },
+                        {
+                            "name": "East Asia",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/eas.m3u"
+                        },
+                        {
+                            "name": "Europe",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/eur.m3u"
+                        },
+                        {
+                            "name": "Europe, the Middle East and Africa",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/emea.m3u"
+                        },
+                        {
+                            "name": "European Union",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/eu.m3u"
+                        },
+                        {
+                            "name": "Gulf Cooperation Council",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/gcc.m3u"
+                        },
+                        {
+                            "name": "Hispanic America",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/hispam.m3u"
+                        },
+                        {
+                            "name": "Latin America",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/latam.m3u"
+                        },
+                        {
+                            "name": "Latin America and the Caribbean",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/lac.m3u"
+                        },
+                        {
+                            "name": "Maghreb",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/maghreb.m3u"
+                        },
+                        {
+                            "name": "Middle East",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/mideast.m3u"
+                        },
+                        {
+                            "name": "Middle East and North Africa",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/mena.m3u"
+                        },
+                        {
+                            "name": "Nordics",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/nord.m3u"
+                        },
+                        {
+                            "name": "North America",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/noram.m3u"
+                        },
+                        {
+                            "name": "Northern America",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/nam.m3u"
+                        },
+                        {
+                            "name": "Northern Europe",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/neu.m3u"
+                        },
+                        {
+                            "name": "Oceania",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/oce.m3u"
+                        },
+                        {
+                            "name": "South America",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/southam.m3u"
+                        },
+                        {
+                            "name": "South Asia",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/sas.m3u"
+                        },
+                        {
+                            "name": "Southeast Asia",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/sea.m3u"
+                        },
+                        {
+                            "name": "Southern Africa",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/saf.m3u"
+                        },
+                        {
+                            "name": "Southern Europe",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/ser.m3u"
+                        },
+                        {
+                            "name": "Sub-Saharan Africa",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/ssa.m3u"
+                        },
+                        {
+                            "name": "United Nations",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/un.m3u"
+                        },
+                        {
+                            "name": "West Africa",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/waf.m3u"
+                        },
+                        {
+                            "name": "West Asia",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/was.m3u"
+                        },
+                        {
+                            "name": "Western Europe",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/wer.m3u"
+                        },
+                        {
+                            "name": "Worldwide",
+                            "flag": "",
+                            "url": "https://iptv-org.github.io/iptv/regions/ww.m3u"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

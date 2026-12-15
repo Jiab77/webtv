@@ -1,0 +1,2 @@
+# Folders that must never be pushed
+data/backup/
