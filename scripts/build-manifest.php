@@ -4,7 +4,10 @@
  * Regenerate data/manifest.json from iptv-org PLAYLISTS.md.
  *
  * Usage:
- *   php scripts/build-manifest.php <path/to/PLAYLISTS.md> [output.json]
+ *   php scripts/build-manifest.php
+ *
+ * The source is a single constant below. It is fetched with cURL
+ * (User-Agent, timeout, fail on HTTP error). No argument, no local copy.
  *
  * Only the three axes requested by the project are kept: category, language,
  * broadcast area (countries + regions). Everything else is ignored.
@@ -13,6 +16,7 @@
 declare(strict_types=1);
 
 const BASE = 'https://iptv-org.github.io/iptv';
+const SOURCE_URL = 'https://raw.githubusercontent.com/iptv-org/iptv/master/PLAYLISTS.md';
 
 const CATEGORY_ROW = '~<tr><td>([^<]+)</td><td align="right">(\d+)</td><td nowrap><code>'
     . 'https://iptv-org\.github\.io/iptv/categories/([a-z0-9-]+)\.m3u</code></td></tr>~';
@@ -113,6 +117,30 @@ function categoryEmoji(string $name): string
     return CATEGORY_EMOJIS[$name] ?? '▫️';
 }
 
+/** Fetch the source over HTTPS. Exits on transport or HTTP error. */
+function fetchSource(string $url): string
+{
+    $handle = curl_init($url);
+    if ($handle === false) {
+        fwrite(STDERR, "Cannot initialize cURL" . PHP_EOL);
+        exit(1);
+    }
+    curl_setopt_array($handle, [
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_FOLLOWLOCATION => true,
+        CURLOPT_USERAGENT => 'webtv-manifest-builder/1.0 (+https://github.com/Jiab77/webtv)',
+        CURLOPT_CONNECTTIMEOUT => 10,
+        CURLOPT_TIMEOUT => 30,
+        CURLOPT_FAILONERROR => true,
+    ]);
+    $body = curl_exec($handle);
+    if ($body === false) {
+        fwrite(STDERR, "Fetch failed: " . curl_error($handle) . PHP_EOL);
+        exit(1);
+    }
+    return $body;
+}
+
 /** @return array<string, mixed> */
 function build(string $markdown): array
 {
@@ -161,7 +189,7 @@ function build(string $markdown): array
     }
 
     return [
-        'source' => 'https://github.com/iptv-org/iptv/blob/master/PLAYLISTS.md',
+        'source' => SOURCE_URL,
         'axes' => [
             'category' => ['title' => 'Categories', 'items' => $categories],
             'language' => ['title' => 'Languages', 'items' => $languages],
@@ -176,19 +204,15 @@ function build(string $markdown): array
     ];
 }
 
-if ($argc < 2 || $argc > 3) {
-    fwrite(STDERR, file_get_contents(__FILE__) . PHP_EOL);
-    exit(2);
-}
+$markdown = fetchSource(SOURCE_URL);
+$data = build($markdown);
 
-$source = $argv[1];
-if (!is_file($source) || !is_readable($source)) {
-    fwrite(STDERR, "Cannot read source: {$source}" . PHP_EOL);
+if (($data['axes']['category']['items'] ?? []) === []) {
+    fwrite(STDERR, "Unexpected source content: no categories found" . PHP_EOL);
     exit(1);
 }
 
-$output = $argv[2] ?? 'data/manifest.json';
-$data = build((string) file_get_contents($source));
+$output = dirname(__DIR__) . '/data/manifest.json';
 $json = json_encode(
     $data,
     JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR

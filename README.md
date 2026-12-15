@@ -57,17 +57,19 @@ Then open <http://127.0.0.1:8000> in your browser.
 | [`data/manifest.json`](data/manifest.json) | The list of categories, languages and areas, with links to the playlists. |
 | [`sw.js`](sw.js) | Service worker: caches the interface only, never the streams or playlists. |
 | [`manifest.webmanifest`](manifest.webmanifest) + [`icons/`](icons/) | Icons and settings for installation as an app. |
-| [`scripts/build-manifest.php`](scripts/build-manifest.php) | Small script to regenerate [`data/manifest.json`](data/manifest.json) from [`PLAYLISTS.md`](https://github.com/iptv-org/iptv/blob/master/PLAYLISTS.md). |
+| [`scripts/build-manifest.php`](scripts/build-manifest.php) | Small script that fetches [`PLAYLISTS.md`](https://github.com/iptv-org/iptv/blob/master/PLAYLISTS.md) and regenerates [`data/manifest.json`](data/manifest.json). |
 
 ## 🔄 Updating the channel list
 
 The channel list does not change when you click a category: the app fetches the matching list from the iptv-org site. `data/manifest.json` only holds the links to those lists.
 
-To regenerate it from a local copy of `PLAYLISTS.md`:
+To regenerate it, just run the script — it downloads the source itself:
 
 ```sh
-php scripts/build-manifest.php /path/to/PLAYLISTS.md data/manifest.json
+php scripts/build-manifest.php
 ```
+
+The source URL is a single constant in the script. No argument, no local copy needed.
 
 ## ⚠️ Known limits
 
