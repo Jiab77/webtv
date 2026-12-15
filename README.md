@@ -18,16 +18,17 @@ It does not broadcast any channels of its own: it reads public playlist links. C
 - Channels marked `[Geo-blocked]` or `[Not 24/7]` are greyed out with a warning.
 - The layout adapts to large screens and to mobile (filters turn into a row of chips).
 
-## ▶️ Use it
+## ▶️ Use it
 
-<p>The easiest way is to open the <a href="https://jiab77.github.io/webtv/" target="_blank" rel="noreferrer">live app</a> — nothing to install, nothing to set up. It works right away in the browser on desktop, tablet and phone.</p>
+The easiest way is to open the <a href="https://jiab77.github.io/webtv/" target="_blank" rel="noreferrer">live app</a> — no store, no account, no install. It just runs in the browser, on desktop, tablet and phone. Any Chromium-based browser or Safari works; Firefox plays it fine but cannot install it as a standalone app.
 
-You can also **install it as an app** and launch it from your desktop or home screen:
+You can also **install it like a native app** (no signature, no store review):
 
-- **On a computer (Chrome / Edge):** look for the **install icon** at the right end of the address bar and click it (or use the browser menu → **Install WebTV…**). The app then opens in its own window, without the browser bar, and its icon lands in your dock / taskbar / applications menu — exactly like a native app.
-- **On mobile:** use your browser's **Add to Home screen** / **Install app** action (Android: usually in the ⋮ menu — iPhone / iPad: **Share** → **Add to Home Screen**).
+- **On a computer:** click the **install icon** at the right end of the address bar (Chrome, Edge, Brave, Vivaldi…), or use the browser menu →
+**Install WebTV…**. It opens in its own window and its icon lands in your dock / taskbar.
+- **On mobile:** **Add to Home screen** / **Install app** (Android: ⋮ menu — iPhone / iPad: **Share** → **Add to Home Screen**).
 
-Installation needs a secure origin (HTTPS), which is the case for the live app above — and for `localhost` if you run it locally.
+Installation needs HTTPS — true for the live app, and for `localhost` if you test locally.
 
 ## 🚀 Test / develop locally
 
