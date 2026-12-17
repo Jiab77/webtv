@@ -15,6 +15,7 @@ jobs:
     steps:
       # git and php are already present in the runner image - no action to download
       - run: |
+          gh auth setup-git
           git clone "https://github.com/${GITHUB_REPOSITORY}.git" repo
       - run: php scripts/build-manifest.php
         working-directory: repo
