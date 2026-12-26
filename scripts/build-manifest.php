@@ -1,7 +1,7 @@
 #!/usr/bin/env php
 <?php
 /**
- * Regenerate data/manifest.json from iptv-org PLAYLISTS.md.
+ * Regenerate data/manifest.json from iptv-org docs/en/playlists.md.
  *
  * Usage:
  *   php scripts/build-manifest.php
@@ -16,13 +16,13 @@
 declare(strict_types=1);
 
 const BASE = 'https://iptv-org.github.io/iptv';
-const SOURCE_URL = 'https://raw.githubusercontent.com/iptv-org/iptv/master/PLAYLISTS.md';
+const SOURCE_URL = 'https://raw.githubusercontent.com/iptv-org/iptv/master/docs/en/playlists.md';
 
 const CATEGORY_ROW = '~<tr><td>([^<]+)</td><td align="right">(\d+)</td><td nowrap><code>'
     . 'https://iptv-org\.github\.io/iptv/categories/([a-z0-9-]+)\.m3u</code></td></tr>~';
 
-const LANGUAGE_ROW = '~<tr><td align="left">([^<]+)</td><td align="right">(\d+)</td>'
-    . '<td align="left" nowrap><code>'
+const LANGUAGE_ROW = '~<tr><td>([^<]+)</td><td align="right">(\d+)</td>'
+    . '<td nowrap><code>'
     . 'https://iptv-org\.github\.io/iptv/languages/([a-z0-9-]+)\.m3u</code></td></tr>~';
 
 const AREA_LINE = '~^- (.*?)\s<code>https://iptv-org\.github\.io/iptv/(countries|regions)/'
@@ -207,9 +207,17 @@ function build(string $markdown): array
 $markdown = fetchSource(SOURCE_URL);
 $data = build($markdown);
 
-if (($data['axes']['category']['items'] ?? []) === []) {
-    fwrite(STDERR, "Unexpected source content: no categories found" . PHP_EOL);
-    exit(1);
+$required = [
+    'categories' => $data['axes']['category']['items'],
+    'languages' => $data['axes']['language']['items'],
+    'countries' => $data['axes']['area']['groups']['countries']['items'],
+    'regions' => $data['axes']['area']['groups']['regions']['items'],
+];
+foreach ($required as $label => $items) {
+    if ($items === []) {
+        fwrite(STDERR, "Unexpected source content: no {$label} found" . PHP_EOL);
+        exit(1);
+    }
 }
 
 $output = dirname(__DIR__) . '/data/manifest.json';
