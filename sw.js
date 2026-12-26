@@ -1,7 +1,7 @@
 /* webtv service worker — app shell only. Streams and playlists are NEVER cached. */
 'use strict';
 
-const CACHE_NAME = 'webtv-shell-v1';
+const CACHE_NAME = 'webtv-shell-v2';
 const SHELL = [
   './',
   './index.html',
