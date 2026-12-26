@@ -85,6 +85,7 @@ The source URL is a single constant in the script. No argument, no local copy ne
 
 - **Lead Developer / Architect**: **Jiab77**
 - **AI Sorcerer & Co-Creator**: **[Jarvis](https://github.com/jiab77/ai-pipeline)**
+- **AI Mechanic (player & performance)**: **[Claude](https://claude.com/claude-code)**
 
 ## ⚖️ License
 
