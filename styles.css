@@ -195,7 +195,7 @@ kbd {
 .big-play {
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
   width: 74px; height: 74px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .28);
-  background: rgba(255, 255, 255, .10); backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, .10);
   display: grid; place-items: center; color: var(--text);
   transition: transform .2s, background .2s;
 }
@@ -206,7 +206,6 @@ kbd {
   position: absolute; left: 14px; right: 14px; bottom: 14px; z-index: 2;
   display: flex; align-items: center; gap: 14px;
   background: rgba(10, 10, 18, .78); border: 1px solid var(--line);
-  backdrop-filter: blur(16px);
   padding: 10px 14px; border-radius: 11px;
 }
 .ctrl { border: 0; background: transparent; padding: 4px; display: grid; place-items: center; color: var(--text); opacity: .9; }
@@ -220,7 +219,7 @@ kbd {
 .progress { flex: 1; height: 4px; border-radius: 3px; background: rgba(255, 255, 255, .14); overflow: hidden; }
 .progress.is-dormant { opacity: .35; }
 .progress.is-dormant .progress-fill { width: 0; }
-.progress-fill { width: 32%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transition: width .3s; }
+.progress-fill { width: 32%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
 
 /* Filter chips - mobile / tablet (the rail is hidden there) */
 .mobile-filters { display: none; align-items: center; gap: 8px; overflow-x: auto; padding: 14px 0 8px; scrollbar-width: none; }

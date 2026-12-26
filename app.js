@@ -1,4 +1,4 @@
-/* webtv - PWA logic: manifest-driven filters, M3U-backed lists, mediabunny player. */
+/* webtv - PWA logic: manifest-driven filters, M3U-backed lists, video player. */
 
 import { loadPlaylist } from './m3u.js';
 import { createPlayer, formatTime } from './player.js';
@@ -23,6 +23,7 @@ import { createPlayer, formatTime } from './player.js';
     player: document.getElementById('player'),
     screen: document.getElementById('screen'),
     playerTitle: document.getElementById('playerTitle'),
+    playerQuality: document.getElementById('playerQuality'),
     playerStatus: document.getElementById('playerStatus'),
     bigPlay: document.getElementById('bigPlay'),
     playBtn: document.getElementById('playBtn'),
@@ -289,7 +290,7 @@ import { createPlayer, formatTime } from './player.js';
   };
 
   const player = createPlayer({
-    canvas: el.screen,
+    video: el.screen,
     onTime: (current, duration) => {
       el.ctrlTime.textContent = formatTime(current);
       const ratio = duration > 0 ? Math.max(0, Math.min(1, current / duration)) : 0;
@@ -302,6 +303,7 @@ import { createPlayer, formatTime } from './player.js';
         if (chip.querySelector('.live-dot')) chip.classList.toggle('is-dormant', !isLive);
       });
     },
+    onQuality: (height) => { el.playerQuality.textContent = height ? `${height}p` : '--'; },
     onError: (message) => setStatus(message, 'error'),
     onReady: ({ state: readyState, problems }) => {
       if (readyState === 'loading') {

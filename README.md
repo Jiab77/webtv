@@ -43,7 +43,7 @@ Then open <http://127.0.0.1:8000> in your browser.
 > Any local web server works instead of PHP if you prefer (for example `npx serve`, `python3 -m http.server`, etc.).
 
 > [!NOTE]
-> No dependencies to download, no build step. The video playback library is loaded from the internet when a channel starts. `localhost` counts as a secure origin, so you can also test the install flow locally from there.
+> No dependencies to download, no build step. The video playback library ([hls.js](https://github.com/video-dev/hls.js)) is loaded from cdnjs when the first channel starts, and the browser checks its hash (SRI) before running it. `localhost` counts as a secure origin, so you can also test the install flow locally from there.
 
 ## 🗂️ Files
 
@@ -53,11 +53,11 @@ Then open <http://127.0.0.1:8000> in your browser.
 | [`styles.css`](styles.css) | Appearance (dark theme, screen adaptation). |
 | [`app.js`](app.js) | Logic: filters, search, channel list, keyboard navigation. |
 | [`m3u.js`](m3u.js) | Reading channel playlists (M3U format). |
-| [`player.js`](player.js) | Video and audio player, based on [mediabunny](https://mediabunny.dev/). |
+| [`player.js`](player.js) | Video and audio player: a `<video>` element fed by [hls.js](https://github.com/video-dev/hls.js), or by the browser itself when hls.js cannot play a channel. |
 | [`data/manifest.json`](data/manifest.json) | The list of categories, languages and areas, with links to the playlists. |
 | [`sw.js`](sw.js) | Service worker: caches the interface only, never the streams or playlists. |
 | [`manifest.webmanifest`](manifest.webmanifest) + [`icons/`](icons/) | Icons and settings for installation as an app. |
-| [`scripts/build-manifest.php`](scripts/build-manifest.php) | Small script that fetches [`PLAYLISTS.md`](https://github.com/iptv-org/iptv/blob/master/PLAYLISTS.md) and regenerates [`data/manifest.json`](data/manifest.json). |
+| [`scripts/build-manifest.php`](scripts/build-manifest.php) | Small script that fetches [`docs/en/playlists.md`](https://github.com/iptv-org/iptv/blob/master/docs/en/playlists.md) and regenerates [`data/manifest.json`](data/manifest.json). |
 
 ## 🔄 Updating the channel list
 
@@ -74,12 +74,12 @@ The source URL is a single constant in the script. No argument, no local copy ne
 ## ⚠️ Known limits
 
 - Some channels cannot be played because of browser restrictions (links without cross-origin permission): the "next stream" button lets you try another link.
-- One channel, **Gulli**, loads but does not show the picture in some players: its video stream is interlaced and the playback engine cannot decode it. Audio works, picture does not. One idea is to fall back to the browser's native video player for this case, but it is not done yet.
+- A few channels, such as **RTS 1**, are broadcast without keyframes in their higher qualities, so they only play in their lowest one.
 
 ## 🌐 Sources
 
 - Channel lists: [iptv-org/iptv](https://github.com/iptv-org/iptv) (CC0).
-- Video playback: [mediabunny](https://mediabunny.dev/), loaded from jsDelivr.
+- Video playback: [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0), loaded from [cdnjs](https://cdnjs.com/libraries/hls.js) with an integrity check.
 
 ## 👥 Credits
 

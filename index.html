@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -58,11 +59,11 @@
     <section class="stage">
       <div class="player" id="player">
         <div class="player-art" aria-hidden="true"></div>
-        <canvas class="player-screen" id="screen" aria-label="Video output"></canvas>
+        <video class="player-screen" id="screen" playsinline aria-label="Video output"></video>
 
         <div class="player-top">
           <span class="chip chip-live is-dormant"><span class="live-dot"></span> LIVE</span>
-          <span class="chip chip-ghost is-dormant" id="playerQuality">1080p</span>
+          <span class="chip chip-ghost is-dormant" id="playerQuality">--</span>
           <span class="player-title" id="playerTitle">Select a channel</span>
         </div>
         <div class="player-status" id="playerStatus" role="status" aria-live="polite"></div>
