@@ -12,13 +12,13 @@
                 },
                 {
                     "name": "Auto",
-                    "count": 34,
+                    "count": 35,
                     "url": "https://iptv-org.github.io/iptv/categories/auto.m3u",
                     "emoji": "🚗"
                 },
                 {
                     "name": "Business",
-                    "count": 79,
+                    "count": 78,
                     "url": "https://iptv-org.github.io/iptv/categories/business.m3u",
                     "emoji": "💼"
                 },
@@ -36,13 +36,13 @@
                 },
                 {
                     "name": "Cooking",
-                    "count": 56,
+                    "count": 55,
                     "url": "https://iptv-org.github.io/iptv/categories/cooking.m3u",
                     "emoji": "🍳"
                 },
                 {
                     "name": "Culture",
-                    "count": 197,
+                    "count": 193,
                     "url": "https://iptv-org.github.io/iptv/categories/culture.m3u",
                     "emoji": "🎭"
                 },
@@ -60,19 +60,19 @@
                 },
                 {
                     "name": "Entertainment",
-                    "count": 906,
+                    "count": 903,
                     "url": "https://iptv-org.github.io/iptv/categories/entertainment.m3u",
                     "emoji": "✨"
                 },
                 {
                     "name": "Family",
-                    "count": 56,
+                    "count": 55,
                     "url": "https://iptv-org.github.io/iptv/categories/family.m3u",
                     "emoji": "👨‍👩‍👧"
                 },
                 {
                     "name": "General",
-                    "count": 2895,
+                    "count": 2890,
                     "url": "https://iptv-org.github.io/iptv/categories/general.m3u",
                     "emoji": "📺"
                 },
@@ -84,7 +84,7 @@
                 },
                 {
                     "name": "Kids",
-                    "count": 426,
+                    "count": 424,
                     "url": "https://iptv-org.github.io/iptv/categories/kids.m3u",
                     "emoji": "🧸"
                 },
@@ -96,31 +96,31 @@
                 },
                 {
                     "name": "Lifestyle",
-                    "count": 152,
+                    "count": 148,
                     "url": "https://iptv-org.github.io/iptv/categories/lifestyle.m3u",
                     "emoji": "🌿"
                 },
                 {
                     "name": "Movies",
-                    "count": 720,
+                    "count": 719,
                     "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
                     "emoji": "🎞️"
                 },
                 {
                     "name": "Music",
-                    "count": 775,
+                    "count": 774,
                     "url": "https://iptv-org.github.io/iptv/categories/music.m3u",
                     "emoji": "🎵"
                 },
                 {
                     "name": "News",
-                    "count": 1065,
+                    "count": 1072,
                     "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
                     "emoji": "📰"
                 },
                 {
                     "name": "Outdoor",
-                    "count": 74,
+                    "count": 73,
                     "url": "https://iptv-org.github.io/iptv/categories/outdoor.m3u",
                     "emoji": "🏕️"
                 },
@@ -150,7 +150,7 @@
                 },
                 {
                     "name": "Series",
-                    "count": 457,
+                    "count": 456,
                     "url": "https://iptv-org.github.io/iptv/categories/series.m3u",
                     "emoji": "📽️"
                 },
@@ -162,13 +162,13 @@
                 },
                 {
                     "name": "Sports",
-                    "count": 458,
+                    "count": 460,
                     "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
                     "emoji": "🏆"
                 },
                 {
                     "name": "Travel",
-                    "count": 62,
+                    "count": 61,
                     "url": "https://iptv-org.github.io/iptv/categories/travel.m3u",
                     "emoji": "✈️"
                 },
@@ -180,7 +180,7 @@
                 },
                 {
                     "name": "Undefined",
-                    "count": 1331,
+                    "count": 1333,
                     "url": "https://iptv-org.github.io/iptv/categories/undefined.m3u",
                     "emoji": "❓"
                 }
@@ -191,13 +191,13 @@
             "items": [
                 {
                     "name": "English",
-                    "count": 2897,
+                    "count": 2913,
                     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u",
                     "emoji": "🇬🇧"
                 },
                 {
                     "name": "Spanish",
-                    "count": 2432,
+                    "count": 2430,
                     "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
                     "emoji": "🇪🇸"
                 },
@@ -215,25 +215,25 @@
                 },
                 {
                     "name": "Portuguese",
-                    "count": 427,
+                    "count": 428,
                     "url": "https://iptv-org.github.io/iptv/languages/por.m3u",
                     "emoji": "🇵🇹"
                 },
                 {
                     "name": "Arabic",
-                    "count": 369,
+                    "count": 370,
                     "url": "https://iptv-org.github.io/iptv/languages/ara.m3u",
                     "emoji": "🇸🇦"
                 },
                 {
                     "name": "Italian",
-                    "count": 361,
+                    "count": 362,
                     "url": "https://iptv-org.github.io/iptv/languages/ita.m3u",
                     "emoji": "🇮🇹"
                 },
                 {
                     "name": "Hindi",
-                    "count": 348,
+                    "count": 347,
                     "url": "https://iptv-org.github.io/iptv/languages/hin.m3u",
                     "emoji": "🇮🇳"
                 },
@@ -251,7 +251,7 @@
                 },
                 {
                     "name": "Romanian",
-                    "count": 247,
+                    "count": 246,
                     "url": "https://iptv-org.github.io/iptv/languages/ron.m3u",
                     "emoji": "🇷🇴"
                 },
@@ -281,7 +281,7 @@
                 },
                 {
                     "name": "Hungarian",
-                    "count": 166,
+                    "count": 167,
                     "url": "https://iptv-org.github.io/iptv/languages/hun.m3u",
                     "emoji": "🇭🇺"
                 },
@@ -290,12 +290,6 @@
                     "count": 135,
                     "url": "https://iptv-org.github.io/iptv/languages/ukr.m3u",
                     "emoji": "🇺🇦"
-                },
-                {
-                    "name": "Vietnamese",
-                    "count": 122,
-                    "url": "https://iptv-org.github.io/iptv/languages/vie.m3u",
-                    "emoji": "🇻🇳"
                 },
                 {
                     "name": "Tamil",
@@ -310,8 +304,14 @@
                     "emoji": "🇩🇰"
                 },
                 {
-                    "name": "Polish",
+                    "name": "Vietnamese",
                     "count": 100,
+                    "url": "https://iptv-org.github.io/iptv/languages/vie.m3u",
+                    "emoji": "🇻🇳"
+                },
+                {
+                    "name": "Polish",
+                    "count": 99,
                     "url": "https://iptv-org.github.io/iptv/languages/pol.m3u",
                     "emoji": "🇵🇱"
                 },
@@ -322,20 +322,20 @@
                     "emoji": "🇸🇪"
                 },
                 {
-                    "name": "Bulgarian",
-                    "count": 95,
-                    "url": "https://iptv-org.github.io/iptv/languages/bul.m3u",
-                    "emoji": "🇧🇬"
-                },
-                {
                     "name": "Czech",
                     "count": 94,
                     "url": "https://iptv-org.github.io/iptv/languages/ces.m3u",
                     "emoji": "🇨🇿"
                 },
                 {
-                    "name": "Bengali",
+                    "name": "Bulgarian",
                     "count": 93,
+                    "url": "https://iptv-org.github.io/iptv/languages/bul.m3u",
+                    "emoji": "🇧🇬"
+                },
+                {
+                    "name": "Bengali",
+                    "count": 91,
                     "url": "https://iptv-org.github.io/iptv/languages/ben.m3u",
                     "emoji": "🇧🇩"
                 },
@@ -347,7 +347,7 @@
                 },
                 {
                     "name": "Malayalam",
-                    "count": 87,
+                    "count": 86,
                     "url": "https://iptv-org.github.io/iptv/languages/mal.m3u",
                     "emoji": "🇮🇳"
                 },
@@ -358,16 +358,16 @@
                     "emoji": "🇰🇷"
                 },
                 {
+                    "name": "Urdu",
+                    "count": 82,
+                    "url": "https://iptv-org.github.io/iptv/languages/urd.m3u",
+                    "emoji": "🇵🇰"
+                },
+                {
                     "name": "Norwegian",
                     "count": 81,
                     "url": "https://iptv-org.github.io/iptv/languages/nor.m3u",
                     "emoji": "🇳🇴"
-                },
-                {
-                    "name": "Urdu",
-                    "count": 78,
-                    "url": "https://iptv-org.github.io/iptv/languages/urd.m3u",
-                    "emoji": "🇵🇰"
                 },
                 {
                     "name": "Panjabi",
@@ -466,22 +466,22 @@
                     "emoji": "🇮🇳"
                 },
                 {
+                    "name": "Azerbaijani",
+                    "count": 22,
+                    "url": "https://iptv-org.github.io/iptv/languages/aze.m3u",
+                    "emoji": "🇦🇿"
+                },
+                {
                     "name": "Marathi",
-                    "count": 23,
+                    "count": 22,
                     "url": "https://iptv-org.github.io/iptv/languages/mar.m3u",
                     "emoji": "🇮🇳"
                 },
                 {
                     "name": "Pashto",
-                    "count": 23,
+                    "count": 22,
                     "url": "https://iptv-org.github.io/iptv/languages/pus.m3u",
                     "emoji": "🇦🇫"
-                },
-                {
-                    "name": "Azerbaijani",
-                    "count": 22,
-                    "url": "https://iptv-org.github.io/iptv/languages/aze.m3u",
-                    "emoji": "🇦🇿"
                 },
                 {
                     "name": "Finnish",
